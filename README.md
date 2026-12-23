@@ -7,7 +7,7 @@
 | 克苏鲁的呼唤（1928） | [Project Gutenberg #68283](https://www.gutenberg.org/ebooks/68283) |
 | 星之彩（1927） | [Project Gutenberg #68236](https://www.gutenberg.org/ebooks/68236) |
 
-两部原著作者为 H. P. Lovecraft（1890–1937）；英文公版，V1 为独立 AI 辅助新译初稿，非出版译本，尚未经完整人工校订。封面为自制 SVG。权利依据：[美国版权局](https://www.copyright.gov/what-is-copyright/index.html) · [中国著作权法](https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html)。其他地区须另行核实。
+两部原著作者为 H. P. Lovecraft（1890–1937）；英文公版；两书 V1 为中译，《克苏鲁的呼唤》JA 为完整日译，均为独立 AI 辅助新译初稿，非出版译本，尚未经完整人工校订。封面为自制 SVG。权利依据：[美国版权局](https://www.copyright.gov/what-is-copyright/index.html) · [中国著作权法](https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html)。其他地区须另行核实。
 
 ## 阅读与贡献
 

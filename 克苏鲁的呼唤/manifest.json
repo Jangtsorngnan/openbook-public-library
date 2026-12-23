@@ -7,8 +7,23 @@
     "C002",
     "C003"
   ],
-  "bytes": 156384,
+  "bytes": 251364,
   "files": [
+    {
+      "path": "数据/JA/C001.json",
+      "bytes": 23796,
+      "sha256": "0d092ea17fe28ad3781586112150177f0e972815cd353daa0bf7a3d73ba3ecd0"
+    },
+    {
+      "path": "数据/JA/C002.json",
+      "bytes": 38316,
+      "sha256": "07321977f29c29639593c91ac205172a89d97261278403b8bf530404f4962f95"
+    },
+    {
+      "path": "数据/JA/C003.json",
+      "bytes": 32852,
+      "sha256": "406414122bf08e666120015c66aae871286ee95fabe469f738ed09cffc48782b"
+    },
     {
       "path": "数据/V1/C001.json",
       "bytes": 16436,
@@ -46,11 +61,12 @@
     },
     {
       "path": "数据/项目.json",
-      "bytes": 625,
-      "sha256": "f75746943c2ac776506287eeefcab24f8038947795131ff839397bde4e97592b"
+      "bytes": 641,
+      "sha256": "c3334814985af6950d287bc743009ae9a1930b9ab8f8c339e17623c134ac8778"
     }
   ],
   "edition_languages": {
-    "V1": "zh"
+    "V1": "zh",
+    "JA": "ja"
   }
 }

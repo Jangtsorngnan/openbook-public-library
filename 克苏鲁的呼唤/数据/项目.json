@@ -24,6 +24,7 @@
   "target_language": "zh",
   "edition": "V1",
   "edition_languages": {
-    "V1": "zh"
+    "V1": "zh",
+    "JA": "ja"
   }
 }

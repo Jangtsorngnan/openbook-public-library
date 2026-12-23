@@ -32,18 +32,20 @@
       "edition": "V1",
       "translation_status": "ai-assisted-draft",
       "cover": "数据/资源/封面.svg",
-      "bytes": 156384,
+      "bytes": 251364,
       "chapter_count": 3,
       "locator": {
         "kind": "repo-relative",
         "manifest": "克苏鲁的呼唤/manifest.json",
-        "sha256": "eb554aa8b0be46d16c75a0bb26b724f4ac3a734ff7c39d4c293c9faaacb72ba1"
+        "sha256": "2189d215ecb66eb294c5eb5c28e0f4737991c0edcf892100c7488093b4bd36df"
       },
       "edition_languages": {
-        "V1": "zh"
+        "V1": "zh",
+        "JA": "ja"
       },
       "translation_languages": [
-        "zh"
+        "zh",
+        "ja"
       ]
     },
     {
