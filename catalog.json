@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "books": [
+    {
+      "id": "the-call-of-cthulhu",
+      "path": "克苏鲁的呼唤",
+      "title": "克苏鲁的呼唤",
+      "title_original": "The Call of Cthulhu",
+      "author": "H. P. 洛夫克拉夫特",
+      "year": 1928,
+      "source_language": "en",
+      "target_language": "zh",
+      "tags": [
+        "洛夫克拉夫特",
+        "H. P. Lovecraft",
+        "Howard Phillips Lovecraft",
+        "文学",
+        "外国文学",
+        "美国文学",
+        "短篇小说",
+        "恐怖小说",
+        "怪奇小说",
+        "宇宙恐怖",
+        "克苏鲁神话",
+        "神话",
+        "梦境",
+        "调查",
+        "海洋",
+        "邪教"
+      ],
+      "source": "The Call of Cthulhu · Weird Tales, February 1928 · Project Gutenberg 68283",
+      "edition": "V1",
+      "translation_status": "ai-assisted-draft",
+      "cover": "数据/资源/封面.svg",
+      "bytes": 156266,
+      "chapter_count": 3,
+      "locator": {
+        "kind": "repo-relative",
+        "manifest": "克苏鲁的呼唤/manifest.json",
+        "sha256": "dd6a583db5bc1c2513b50c0e681acd4ca5a3afd2c83966124d3c6cff0425906a"
+      }
+    },
+    {
+      "id": "the-colour-out-of-space",
+      "path": "星之彩",
+      "title": "星之彩",
+      "title_original": "The Colour Out of Space",
+      "author": "H. P. 洛夫克拉夫特",
+      "year": 1927,
+      "source_language": "en",
+      "target_language": "zh",
+      "tags": [
+        "洛夫克拉夫特",
+        "H. P. Lovecraft",
+        "Howard Phillips Lovecraft",
+        "文学",
+        "外国文学",
+        "美国文学",
+        "短篇小说",
+        "恐怖小说",
+        "怪奇小说",
+        "宇宙恐怖",
+        "科幻小说",
+        "外星生命",
+        "陨石",
+        "阿卡姆",
+        "异变",
+        "乡村",
+        "环境"
+      ],
+      "source": "The Colour Out of Space · Amazing Stories, September 1927 · Project Gutenberg 68236",
+      "edition": "V1",
+      "translation_status": "ai-assisted-draft",
+      "cover": "数据/资源/封面.svg",
+      "bytes": 147075,
+      "chapter_count": 1,
+      "locator": {
+        "kind": "repo-relative",
+        "manifest": "星之彩/manifest.json",
+        "sha256": "12521d9b3f8443317d4bf09f60ca651b5a474b0bfaacfacfe87a7650b4add563"
+      }
+    }
+  ]
+}

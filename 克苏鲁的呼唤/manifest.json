@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "the-call-of-cthulhu",
+  "edition": "V1",
+  "chapters": [
+    "C001",
+    "C002",
+    "C003"
+  ],
+  "bytes": 156266,
+  "files": [
+    {
+      "path": "数据/V1/C001.json",
+      "bytes": 16436,
+      "sha256": "733b90eef9314c89bc80282b5766dc25fb1244da1c79d5cf4fa1113298542255"
+    },
+    {
+      "path": "数据/V1/C002.json",
+      "bytes": 28464,
+      "sha256": "f2016f0fb221060b347cd482971c0cd63ac543a155e6756d40835338b97887bc"
+    },
+    {
+      "path": "数据/V1/C003.json",
+      "bytes": 25333,
+      "sha256": "5418e5e4fb46a588fe9c001f17d11a593f2d31d3df1479e0340372ccf9d8cfb7"
+    },
+    {
+      "path": "数据/原文/C001.json",
+      "bytes": 20026,
+      "sha256": "4c95ef63e1e8dcab1d8323632d034bfaa699e546719d3628a04428667d56eab9"
+    },
+    {
+      "path": "数据/原文/C002.json",
+      "bytes": 33224,
+      "sha256": "3472f140127f966c96a0f22d2ff3e07dc5f26d315edc12327277fc0fe9c4ecbf"
+    },
+    {
+      "path": "数据/原文/C003.json",
+      "bytes": 29553,
+      "sha256": "44a3b21ef24d30ac86e1e0a1202f41e7a3701df47efeaca358a329975ccde3cf"
+    },
+    {
+      "path": "数据/资源/封面.svg",
+      "bytes": 2723,
+      "sha256": "73385286622c854ad7f55fa591813f5cefaa2af3d41b8680fe14d4423f572d5c"
+    },
+    {
+      "path": "数据/项目.json",
+      "bytes": 507,
+      "sha256": "d8266f6175dcc093a2b9743a0dccbaeafc12b7ba796ac1a0497b1e938558de02"
+    }
+  ]
+}

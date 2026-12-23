@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "the-colour-out-of-space",
+  "edition": "V1",
+  "chapters": [
+    "C001"
+  ],
+  "bytes": 147075,
+  "files": [
+    {
+      "path": "数据/V1/C001.json",
+      "bytes": 67103,
+      "sha256": "19d8f7176150a6bb99301b7c58ee87b21a25893910307470d7d80f015288991a"
+    },
+    {
+      "path": "数据/原文/C001.json",
+      "bytes": 76520,
+      "sha256": "f1287d034e4c1762962d1aaebe274351146be0f29138a2aeea51c411805cf49a"
+    },
+    {
+      "path": "数据/资源/封面.svg",
+      "bytes": 2925,
+      "sha256": "c765876471c7212a30e95e161b9e95dd869f767e43cd951b1b16346bc5156afc"
+    },
+    {
+      "path": "数据/项目.json",
+      "bytes": 527,
+      "sha256": "dc71f730f63d836c5fcfa95ca08d48bbc56a4df6008f1e155daf4aeb710a7469"
+    }
+  ]
+}
