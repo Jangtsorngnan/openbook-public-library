@@ -20,5 +20,11 @@
     "异变",
     "乡村",
     "环境"
-  ]
+  ],
+  "source_language": "en",
+  "target_language": "zh",
+  "edition": "V1",
+  "edition_languages": {
+    "V1": "zh"
+  }
 }

@@ -7,7 +7,7 @@
     "C002",
     "C003"
   ],
-  "bytes": 156266,
+  "bytes": 156384,
   "files": [
     {
       "path": "数据/V1/C001.json",
@@ -46,8 +46,11 @@
     },
     {
       "path": "数据/项目.json",
-      "bytes": 507,
-      "sha256": "d8266f6175dcc093a2b9743a0dccbaeafc12b7ba796ac1a0497b1e938558de02"
+      "bytes": 625,
+      "sha256": "f75746943c2ac776506287eeefcab24f8038947795131ff839397bde4e97592b"
     }
-  ]
+  ],
+  "edition_languages": {
+    "V1": "zh"
+  }
 }

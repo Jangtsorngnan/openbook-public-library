@@ -32,13 +32,19 @@
       "edition": "V1",
       "translation_status": "ai-assisted-draft",
       "cover": "数据/资源/封面.svg",
-      "bytes": 156266,
+      "bytes": 156384,
       "chapter_count": 3,
       "locator": {
         "kind": "repo-relative",
         "manifest": "克苏鲁的呼唤/manifest.json",
-        "sha256": "dd6a583db5bc1c2513b50c0e681acd4ca5a3afd2c83966124d3c6cff0425906a"
-      }
+        "sha256": "eb554aa8b0be46d16c75a0bb26b724f4ac3a734ff7c39d4c293c9faaacb72ba1"
+      },
+      "edition_languages": {
+        "V1": "zh"
+      },
+      "translation_languages": [
+        "zh"
+      ]
     },
     {
       "id": "the-colour-out-of-space",
@@ -72,13 +78,19 @@
       "edition": "V1",
       "translation_status": "ai-assisted-draft",
       "cover": "数据/资源/封面.svg",
-      "bytes": 147075,
+      "bytes": 147193,
       "chapter_count": 1,
       "locator": {
         "kind": "repo-relative",
         "manifest": "星之彩/manifest.json",
-        "sha256": "12521d9b3f8443317d4bf09f60ca651b5a474b0bfaacfacfe87a7650b4add563"
-      }
+        "sha256": "4dceb562af0df6e97b7a2c29dfcde9e1b49b7cd292eea8d9a80f6de53e69a053"
+      },
+      "edition_languages": {
+        "V1": "zh"
+      },
+      "translation_languages": [
+        "zh"
+      ]
     }
   ]
 }

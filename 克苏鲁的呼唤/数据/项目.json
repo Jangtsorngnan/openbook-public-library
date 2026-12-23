@@ -19,5 +19,11 @@
     "调查",
     "海洋",
     "邪教"
-  ]
+  ],
+  "source_language": "en",
+  "target_language": "zh",
+  "edition": "V1",
+  "edition_languages": {
+    "V1": "zh"
+  }
 }
