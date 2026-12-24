@@ -1,0 +1,1 @@
+德文底本：Karl Marx / Friedrich Engels, Marx-Engels-Archiv, Band I (1926), pp. 230–306. [原印本扫描](https://archive.org/details/marx-engels-archiv.-1926.-band-i)。正文及译本为公版作者原文和独立 AI 辅助新译稿；未复制现代译本或编辑校勘。封面为独立绘制 SVG。

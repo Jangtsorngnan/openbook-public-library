@@ -1,0 +1,25 @@
+{
+  "code": "C008",
+  "order": 8,
+  "title": "附录二：导言删段及异文",
+  "blocks": [
+    {
+      "id": "C008-H01",
+      "kind": "heading",
+      "level": 1,
+      "text": "Anhang: Einleitung — gestrichener Absatz und Variante"
+    },
+    {
+      "id": "I005",
+      "kind": "paragraph",
+      "location": "p234",
+      "text": "⟨Wir schicken daher der speziellen Kritik der einzelnen Repräsentanten dieser Bewegung einige allgemeine Bemerkungen ⟪über die deutsche Philosophie und die gesamte Ideologie⟫ voraus. ⟪Diese Bemerkungen werden hinreichen, um den Standpunkt unserer Kritik soweit zu bezeichnen, als es zum Verständnis und zur Begründung der nachfolgenden Einzelkritiken nötig [ist]. Wir stellen diese Bemerkungen gerade Feuerbach gegenüber, weil er der einzige ist, der wenigstens einen Fortschritt gemacht hat und auf dessen Sachen man de bonne foi eingehen kann⟫ welche die ihnen allen gemeinsamen ideologischen Voraussetzungen näher beleuchten werden.⟩"
+    },
+    {
+      "id": "V001",
+      "kind": "paragraph",
+      "location": "p234 n. 6",
+      "text": "Um diese philosophische Marktschreierei, die selbst in der Brust des ehrsamen deutschen Bürgers ein wohltätiges Nationalgefühl erweckt, richtig zu würdigen, um die Kleinlichkeit, die lokale Borniertheit dieser ganzen junghegelschen Bewegung, um namentlich den tragikomischen Kontrast zwischen den wirklichen Leistungen dieser Helden und den Illusionen über diese Leistungen anschaulich zu machen, ist es nötig, sich den ganzen Spektakel einmal von einem Standpunkt anzusehen, der außerhalb Deutschlands liegt."
+    }
+  ]
+}

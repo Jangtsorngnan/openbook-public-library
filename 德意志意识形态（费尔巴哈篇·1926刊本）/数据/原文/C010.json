@@ -1,0 +1,31 @@
+{
+  "code": "C010",
+  "order": 10,
+  "title": "附录四：B 节自记与删稿",
+  "blocks": [
+    {
+      "id": "C010-H01",
+      "kind": "heading",
+      "level": 1,
+      "text": "Anhang: B — Notizen und gestrichener Entwurf"
+    },
+    {
+      "id": "B040",
+      "kind": "paragraph",
+      "location": "p294",
+      "text": "Fortzufahren —"
+    },
+    {
+      "id": "B042",
+      "kind": "paragraph",
+      "location": "p295",
+      "text": "(Persönliche Energie der Individuen einzelner Nationen — Deutsche und Amerikaner — Energie schon durch Rassenkreuzung — daher die Deutschen kretinmäßig — in Frankreich, England, etc. fremde Völker auf einen schon entwickelten, in Amerika auf einen ganz neuen Boden verpflanzt, in Deutschland die naturwüchsige Bevölkerung ruhig sitzen geblieben.)"
+    },
+    {
+      "id": "B044",
+      "kind": "paragraph",
+      "location": "p296",
+      "text": "⟨Es ist also jetzt soweit gekommen, daß die zu einer Totalität entwickelten und mit einem universellen Verkehr zusammenhängenden Produktivkräfte gar nicht mehr von den Individuen angeeignet werden können.⟩"
+    }
+  ]
+}

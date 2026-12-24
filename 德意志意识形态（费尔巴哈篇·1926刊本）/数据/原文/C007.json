@@ -1,0 +1,67 @@
+{
+  "code": "C007",
+  "order": 7,
+  "title": "附录一：序言删稿",
+  "blocks": [
+    {
+      "id": "C007-H01",
+      "kind": "heading",
+      "level": 1,
+      "text": "Anhang: Gestrichene Entwürfe zur Vorrede"
+    },
+    {
+      "id": "D001",
+      "kind": "paragraph",
+      "location": "p231",
+      "text": "Der deutsche ⟨Philosophie⟩ Idealismus sondert sich durch einen spezifischen Unterschied von der Ideologie aller andern Völker ab. Auch diese betrachtet die Welt als durch Ideen beherrscht, die Ideen und Begriffe als bestimmende Prinzipien ⟨als die letzte und wahrste Form⟩, bestimmte Gedanken als das den Philosophen zugängliche Mysterium der materiellen Welt."
+    },
+    {
+      "id": "D002",
+      "kind": "paragraph",
+      "location": "p231",
+      "text": "Hegel hatte den positiven Idealismus vollendet. Nicht nur hatte sich ihm die ganze materielle Welt in eine Gedankenwelt und die ganze Geschichte in eine Geschichte von Gedanken verwandelt. Er begnügt sich nicht, die Gedankendinge einzuregistrieren, er suchte auch den Produktionsakt darzustellen."
+    },
+    {
+      "id": "D003",
+      "kind": "paragraph",
+      "location": "p231",
+      "text": "⟨Die deutschen Philosophen, aus ihrer Traumwelt aufgerüttelt, protestieren gegen die Gedankenwelt, der sie die Vorstellung der wirklichen, leib[lichen] …⟩"
+    },
+    {
+      "id": "D004",
+      "kind": "paragraph",
+      "location": "p231–232",
+      "text": "Die deutschen philosophischen Kritiker ⟨haben einen gemeinschaftlichen Gegner, das Hegelsche System. Dieses System ist die Welt, die sie bekämpfen. Ihre [?] theoretische Voraussetzung, die sie zugleich zu vernichten suchen — das Hegelsche System⟩ behaupten sämtlich, daß Ideen, Vorstellungen, Begriffe bisher den wirklichen Menschen, die Welt beherrscht und bestimmt haben, daß die wirkliche Welt ein Produkt der ideellen Welt ist. Das findet bis auf diesen Augenblick statt, das soll aber anders werden. Sie unterscheiden sich in der Art, wie sie die nach ihrer Ansicht unter der Macht ihrer eigenen freien Gedanken seufzende Menschenwelt erlösen wollen; sie unterscheiden sich in dem, was sie für freie Gedanken erklären; sie stimmen überein in dem Glauben dieser Gedankenherrschaft, sie stimmen überein in dem Glauben, daß ⟨ihre Methode [einen] zu bekämpfen⟩ ihr kritischer Denkakt den Untergang des Bestehenden herbeiführen müsse, sei es nun, daß sie ihre isolierte Denktätigkeit für zureichender halten oder das allgemeine Bewußtsein erobern wollen."
+    },
+    {
+      "id": "D005",
+      "kind": "paragraph",
+      "location": "p232",
+      "text": "⟨Der Glaube, daß die reelle Welt das Produkt der ideellen Welt sei, daß die Welt der Ideen⟩ […]"
+    },
+    {
+      "id": "D006",
+      "kind": "paragraph",
+      "location": "p232",
+      "text": "⟨Seitdem die deutschen Philosophen⟩ An ihrer Hegelschen Gedankenwelt irre geworden, protestieren die deutschen Philosophen gegen die Herrschaft der Gedanken, ⟨oder was dasselbe⟩ Ideen, Vorstellungen, die bisher nach ihrer Ansicht, d. h. nach der Illusion Hegels, die wirkliche Welt produzierten, bestimmten, beherrschten. Sie legen Protest ein und verenden […]"
+    },
+    {
+      "id": "D007",
+      "kind": "paragraph",
+      "location": "p232",
+      "text": "Nach dem Hegelschen System hatten Ideen, Gedanken, Begriffe das wirkliche Leben der Menschen, ihre materielle Welt, ihre reellen Verhältnisse produziert, bestimmt, beherrscht. Seine rebellischen Schüler ⟨bezweifeln dies keinen Aug …⟩ ⟨haben keinen Augenblick diese seine⟩ nehmen dies von ihm […]"
+    },
+    {
+      "id": "D008",
+      "kind": "paragraph",
+      "location": "p232",
+      "text": "⟨Seitdem sie nicht mehr an das Hegelsche System, das ihnen bisher mit d.⟩"
+    },
+    {
+      "id": "D009",
+      "kind": "paragraph",
+      "location": "p232",
+      "text": "⟨Die deutschen Philosophen⟩"
+    }
+  ]
+}

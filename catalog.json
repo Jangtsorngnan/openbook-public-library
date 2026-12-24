@@ -93,6 +93,57 @@
       "translation_languages": [
         "zh"
       ]
+    },
+    {
+      "id": "the-german-ideology-feuerbach-1926",
+      "path": "德意志意识形态（费尔巴哈篇·1926刊本）",
+      "title": "德意志意识形态（费尔巴哈篇·1926刊本）",
+      "title_original": "Die deutsche Ideologie · Feuerbach (1926)",
+      "author": "卡尔·马克思、弗里德里希·恩格斯",
+      "year": 1926,
+      "source_language": "de",
+      "target_language": "zh",
+      "tags": [
+        "卡尔·马克思",
+        "Karl Marx",
+        "弗里德里希·恩格斯",
+        "Friedrich Engels",
+        "马克思主义",
+        "哲学",
+        "德国哲学",
+        "唯物主义",
+        "历史唯物主义",
+        "唯心主义",
+        "青年黑格尔派",
+        "路德维希·费尔巴哈",
+        "意识形态",
+        "生产力",
+        "分工",
+        "社会交往",
+        "市民社会",
+        "政治哲学",
+        "所有制"
+      ],
+      "description": "人们为什么相信，只要改变头脑中的观念，就能改变现实？马克思和恩格斯由此把视线转向现实的个人、物质生产、分工和社会交往，考察意识形态的形成。本阅读译稿据1926年德文刊本独立制作中英两译，可与德文逐段对照。",
+      "source": "Marx-Engels-Archiv, Band I (1926), pp. 230–306",
+      "edition": "V1",
+      "translation_status": "ai-assisted-draft",
+      "cover": "数据/资源/封面.svg",
+      "bytes": 494026,
+      "chapter_count": 10,
+      "locator": {
+        "kind": "repo-relative",
+        "manifest": "德意志意识形态（费尔巴哈篇·1926刊本）/manifest.json",
+        "sha256": "8fb6a31ff9ed04cb57ad07e7fbfe7c9851dfc7fefedf984c653c4840c84c64d7"
+      },
+      "edition_languages": {
+        "V1": "zh",
+        "EN": "en"
+      },
+      "translation_languages": [
+        "zh",
+        "en"
+      ]
     }
   ]
 }

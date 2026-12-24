@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "id": "the-german-ideology-feuerbach-1926",
+  "edition": "V1",
+  "chapters": [
+    "C001",
+    "C002",
+    "C003",
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C008",
+    "C009",
+    "C010"
+  ],
+  "bytes": 494026,
+  "files": [
+    {
+      "path": "数据/EN/C001.json",
+      "bytes": 2096,
+      "sha256": "e58d114f3493e29546d994d49fddf5b73c085e411ff356735b2f3dc9f353999e"
+    },
+    {
+      "path": "数据/EN/C002.json",
+      "bytes": 2586,
+      "sha256": "5aaf705ba768502581ef1dba26c84672da801936905bfe4c3b86b8889fad16b3"
+    },
+    {
+      "path": "数据/EN/C003.json",
+      "bytes": 65891,
+      "sha256": "47068a2273a6ad25e2d6b94161a9032c8b9c08e908b90e9eb09af5216254d677"
+    },
+    {
+      "path": "数据/EN/C004.json",
+      "bytes": 59248,
+      "sha256": "d8d546297ac9f4981cff4a8d2b39bfc66e9555c35bde76387b9acc4d879e25da"
+    },
+    {
+      "path": "数据/EN/C005.json",
+      "bytes": 8779,
+      "sha256": "2cb55c974b69fca8a4f00504c6a4a75e8d10ceca10328576a35aabd2eb6ffc0a"
+    },
+    {
+      "path": "数据/EN/C006.json",
+      "bytes": 8276,
+      "sha256": "ec95b8048aac42e5a9040d366edde0c75097d55e3c3c7e715d20ef9024c002dd"
+    },
+    {
+      "path": "数据/EN/C007.json",
+      "bytes": 2837,
+      "sha256": "79cc61513764375090842f0196d6d52e029678b74810f67a9ba6dc4cf3f2e7d2"
+    },
+    {
+      "path": "数据/EN/C008.json",
+      "bytes": 1124,
+      "sha256": "e038c5e268c6811f17276026cb61d90adea747f33ae5fce504ef9d90634acd02"
+    },
+    {
+      "path": "数据/EN/C009.json",
+      "bytes": 5641,
+      "sha256": "331202ea3de592c8d4de258e0dffae668c9792d4da6fc8beb660ae807d4e5646"
+    },
+    {
+      "path": "数据/EN/C010.json",
+      "bytes": 801,
+      "sha256": "36acc6295f5b710203f12e5296d07d0e805f668f676f82a23a58485ec6b6148f"
+    },
+    {
+      "path": "数据/V1/C001.json",
+      "bytes": 1980,
+      "sha256": "e75234de7c54414229566a354a68ec985bd26ebfe2584f6a665e48a9cb1f0447"
+    },
+    {
+      "path": "数据/V1/C002.json",
+      "bytes": 2272,
+      "sha256": "1e272a34ae2655c3cb048bddfc94230ff668d193d0b453db4aa922df624fb87a"
+    },
+    {
+      "path": "数据/V1/C003.json",
+      "bytes": 61027,
+      "sha256": "7daf0e63715ae00b042874ebea4876956dab8d0f6cb7a0ecb6e8c29fe87ebc31"
+    },
+    {
+      "path": "数据/V1/C004.json",
+      "bytes": 50320,
+      "sha256": "879acea599c2614ce1d144c1d2770ba5a74179a9955223206ac932b5d31c7cb4"
+    },
+    {
+      "path": "数据/V1/C005.json",
+      "bytes": 7770,
+      "sha256": "48d5d0e2acacfa1b2bc9bf35be6b604daac9c1102412695f2286474c5f8534d7"
+    },
+    {
+      "path": "数据/V1/C006.json",
+      "bytes": 6842,
+      "sha256": "fc0e5a489c22f225cc6f5a1c489c8f96b6216e9937aaa76b6d5f539691659d32"
+    },
+    {
+      "path": "数据/V1/C007.json",
+      "bytes": 2769,
+      "sha256": "b8328160c38ec5255e8fbc307f478832b68409952cda0c8908639d61d4517225"
+    },
+    {
+      "path": "数据/V1/C008.json",
+      "bytes": 994,
+      "sha256": "2531222bd8b21efa84555b8e10a1e6831681e1ac81bda52b2863a875e6d79f83"
+    },
+    {
+      "path": "数据/V1/C009.json",
+      "bytes": 5314,
+      "sha256": "9c9fade3148d6f2567ed6002fad8982739d2209500ec70062f74503ecc9cc8c9"
+    },
+    {
+      "path": "数据/V1/C010.json",
+      "bytes": 689,
+      "sha256": "d79a892d9427a3b7f495ca12e174a5928effb28dd7495790708e5e441c5bb967"
+    },
+    {
+      "path": "数据/原文/C001.json",
+      "bytes": 2871,
+      "sha256": "0987d23e4fc8d16ed9b9135ef778b02d1e7108ce43951c591463cb3be4dae565"
+    },
+    {
+      "path": "数据/原文/C002.json",
+      "bytes": 3723,
+      "sha256": "0993a31f8eee28b36f8bcdc3202f7c6cbbcac272f6692fb87bbe4a9d30563301"
+    },
+    {
+      "path": "数据/原文/C003.json",
+      "bytes": 79292,
+      "sha256": "770e63ea90eae00a2002193e74509749e3deedab2d2540735356c7be953c4865"
+    },
+    {
+      "path": "数据/原文/C004.json",
+      "bytes": 71562,
+      "sha256": "4ccb38a2d9ff58a358d90ba90f5376fe11ffb16b322a97e60e9834086fcc6ab1"
+    },
+    {
+      "path": "数据/原文/C005.json",
+      "bytes": 11548,
+      "sha256": "dee2024a16f5b179570157db455c9bdf16976cf51e783ccbc585017788e67d0b"
+    },
+    {
+      "path": "数据/原文/C006.json",
+      "bytes": 9984,
+      "sha256": "7f59ca1ecb96c433c0d1bd5b22ec262d4a4bfe59860dcf792e81bb6743104bee"
+    },
+    {
+      "path": "数据/原文/C007.json",
+      "bytes": 3962,
+      "sha256": "903ab009f7eb7bd7c69d0ac871378b49b86f8ab3705d42e8c04d202bf3a71f12"
+    },
+    {
+      "path": "数据/原文/C008.json",
+      "bytes": 1635,
+      "sha256": "95b542dbfe75634be2da0dae92fb008143cd295e8b9837acf784f389fc7f0bbe"
+    },
+    {
+      "path": "数据/原文/C009.json",
+      "bytes": 7484,
+      "sha256": "928d96cd176c8d1c23ab6496f70ed8730b9db8e2c79d1ddcc25132380924574b"
+    },
+    {
+      "path": "数据/原文/C010.json",
+      "bytes": 1143,
+      "sha256": "10a906777866f4e6b3988eec22782cadb4ecf842e95fcb0df57fbb24f856eed9"
+    },
+    {
+      "path": "数据/资源/封面.svg",
+      "bytes": 981,
+      "sha256": "ef62b1d3d953b1adb451d8c96da9f8ec3f82549c1f2d7ba00540751c72536df7"
+    },
+    {
+      "path": "数据/项目.json",
+      "bytes": 2585,
+      "sha256": "c417905158d0cf7f6d20bb06475f123e9741be49ae3f4c34aa0cb5e32ff2d399"
+    }
+  ]
+}

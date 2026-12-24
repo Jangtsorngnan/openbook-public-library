@@ -1,0 +1,73 @@
+{
+  "code": "C006",
+  "order": 6,
+  "title": "分工和所有制形式",
+  "blocks": [
+    {
+      "id": "C006-H01",
+      "kind": "heading",
+      "level": 1,
+      "text": "Teilung der Arbeit und Formen des Eigentums"
+    },
+    {
+      "id": "E001",
+      "kind": "paragraph",
+      "location": "p303",
+      "text": "Die Beziehungen verschiedener Nationen untereinander hängen davon ab, wie weit jede von ihnen ihre Produktivkräfte, die Teilung der Arbeit und den innern Verkehr entwickelt hat. Dieser Satz ist allgemein anerkannt. Aber nicht nur die Beziehung einer Nation zu anderen, sondern auch die ganze innere Gliederung dieser Nation selbst hängt von der Entwicklungsstufe ihrer Produktion u. ihres inneren und äußeren Verkehrs ab. Wie weit die Produktionskräfte einer Nation entwickelt sind, zeigt am augenscheinlichsten der Grad, bis zu dem die Teilung der Arbeit entwickelt ist. Jede neue Produktivkraft, sofern sie nicht eine bloß quantitative Ausdehnung der bisher schon bekannten Produktivkräfte ist, (z.B. Urbarmachung von Ländereien) hat eine neue Ausbildung der Teilung der Arbeit zur Folge."
+    },
+    {
+      "id": "E002",
+      "kind": "paragraph",
+      "location": "p303",
+      "text": "Die Teilung der Arbeit innerhalb einer Nation führt zunächst die Trennung der industriellen und kommerziellen von der ackerbauenden Arbeit und damit die Trennung von Stadt und Land und den Gegensatz der Interessen beider herbei. Ihre weitere Entwicklung führt zur Trennung der kommerziellen Arbeit von der industriellen. Zu gleicher Zeit entwickeln sich durch die Teilung der Arbeit innerhalb dieser verschiedenen Branchen wieder verschiedene Abteilungen unter den zu bestimmten Arbeiten zusammenwirkenden Individuen. Die Stellung dieser einzelnen Abteilungen gegeneinander ist bedingt durch die Betriebsweise der ackerbauenden, industriellen und kommerziellen Arbeit (Patriarchalismus, Sklaverei, Stände, Klassen). Dieselben Verhältnisse zeigen sich bei entwickelterem Verkehr in den Beziehungen verschiedener Nationen zueinander."
+    },
+    {
+      "id": "E003",
+      "kind": "paragraph",
+      "location": "p303",
+      "text": "Die verschiedenen Entwicklungsstufen der Teilung der Arbeit sind ebensoviel verschiedene Formen des Eigentums; d. h. die jedesmalige Stufe der Teilung der Arbeit bestimmt auch die Verhältnisse der Individuen zueinander in Beziehung auf das Material, Instrument und Produkt der Arbeit."
+    },
+    {
+      "id": "E004",
+      "kind": "paragraph",
+      "location": "p303–304",
+      "text": "Die erste Form des Eigentums ist das Stammeigentum. Es entspricht der unentwickelten Stufe der Produktion, auf der ein Volk von Jagd und Fischfang, von Viehzucht oder höchstens vom Ackerbau sich nährt. Es setzt in diesem letzteren Falle eine große Masse unbebauter Ländereien voraus. Die Teilung der Arbeit ist auf dieser Stufe noch sehr wenig entwickelt und beschränkt sich auf eine weitere Ausdehnung der in der Familie gegebenen naturwüchsigen Teilung der Arbeit. Die gesellschaftliche Gliederung beschränkt sich daher auf eine Ausdehnung der Familie: patriarchalische Stammhäupter, unter ihnen die Stammitglieder, endlich Sklaven. Die in der Familie latente Sklaverei entwickelt sich erst allmählich mit der Vermehrung der Bevölkerung und der Bedürfnisse und mit der Ausdehnung des äußeren Verkehrs, sowohl des Kriegs wie des Tauschhandels."
+    },
+    {
+      "id": "E005",
+      "kind": "paragraph",
+      "location": "p304",
+      "text": "Die zweite Form ist das antike Gemeinde- und Staatseigentum, das namentlich aus der Vereinigung mehrerer Stämme zu einer Stadt durch Vertrag oder Eroberung hervorgeht und bei dem die Sklaverei fortbestehen bleibt. Neben dem Gemeindeeigentum entwickelt sich schon das mobile und später auch das immobile Privateigentum, aber als eine abnorme, dem Gemeindeeigentum untergeordnete Form. Die Staatsbürger besitzen nur in ihrer Gemeinschaft die Macht über ihre arbeitenden Sklaven und sind schon deshalb an die Form des Gemeindeeigentums gebunden. Es ist das gemeinschaftliche Privateigentum der aktiven Staatsbürger, die den Sklaven gegenüber gezwungen sind, in dieser naturwüchsigen Weise der Assoziation zu bleiben. Daher verfällt die ganze hierauf basierende Gliederung der Gesellschaft und mit ihr die Macht des Volks in demselben Grade, in dem namentlich das immobile Privateigentum sich entwickelt. Die Teilung der Arbeit ist schon entwickelter. Wir finden schon den Gegensatz von Stadt und Land, später den Gegensatz zwischen Staaten, die das städtische und die das Land-Interesse repräsentieren, und innerhalb der Städte selbst den Gegensatz zwischen Industrie und Seehandel. Das Klassenverhältnis zwischen Bürgern und Sklaven ist vollständig ausgebildet."
+    },
+    {
+      "id": "E006",
+      "kind": "paragraph",
+      "location": "p304–305",
+      "text": "Mit der Entwicklung des Privateigentums treten hier zuerst dieselben Verhältnisse ein, die wir beim modernen Privateigentum, nur in ausgedehnterem Maßstabe, wiederfinden werden. Einerseits die Konzentration des Privateigentums, die in Rom sehr früh anfing (Beweis das Licinische Ackergesetz), seit den Bürgerkriegen und namentlich unter den Kaisern sehr rasch vor sich ging; anderseits im Zusammenhange hiermit die Verwandlung der plebejischen kleinen Bauern in ein Proletariat, das aber bei seiner halben Stellung zwischen besitzenden Bürgern und Sklaven zu keiner selbständigen Entwicklung kam."
+    },
+    {
+      "id": "E007",
+      "kind": "paragraph",
+      "location": "p305",
+      "text": "Die dritte Form ist das feudale oder ständische Eigentum. Wenn das Altertum von der Stadt und ihrem kleinen Gebiet ausging, so ging das Mittelalter vom Lande aus. Die vorgefundene dünne, über eine große Bodenfläche zersplitterte Bevölkerung, die durch die Eroberer keinen großen Zuwachs erhielt, bedingte diesen veränderten Ausgangspunkt. Im Gegensatz zu Griechenland und Rom beginnt die feudale Entwicklung daher auf einem viel ausgedehnteren, durch die römischen Eroberungen und die anfangs damit verknüpfte Ausbreitung der Agrikultur vorbereiteten Terrain. Die letzten Jahrhunderte des verfallenden römischen Reichs und die Eroberung durch die Barbaren selbst zerstörten eine Masse von Produktivkräften; der Ackerbau war gesunken, die Industrie aus Mangel an Absatz verfallen, der Handel eingeschlafen oder gewaltsam unterbrochen, die ländliche und städtische Bevölkerung hatte abgenommen. Diese vorgefundenen Verhältnisse und die dadurch bedingte Weise der Organisation der Eroberung entwickelten unter dem Einflusse der germanischen Heerverfassung das feudale Eigentum. Es beruht, wie das Stamm- und Gemeinde-Eigentum, wieder auf einem Gemeinwesen, dem aber nicht wie dem antiken, die Sklaven, sondern die leibeigenen kleinen Bauern als unmittelbar produzierende Klasse gegenüberstehen. Zugleich mit der vollständigen Ausbildung des Feudalismus tritt noch der Gegensatz gegen die Städte hinzu. Die hierarchische Gliederung des Grundbesitzes und die damit zusammenhängenden bewaffneten Gefolgschaften gaben dem Adel die Macht über die Leibeignen. Diese feudale Gliederung war ebensogut wie das antike Gemeindeeigentum eine Assoziation gegenüber der beherrschten produzierenden Klasse; nur war die Form der Assoziation und das Verhältnis zu den unmittelbaren Produzenten verschieden, weil verschiedene Produktionsbedingungen vorlagen."
+    },
+    {
+      "id": "E008",
+      "kind": "paragraph",
+      "location": "p305–306",
+      "text": "Dieser feudalen Gliederung des Grundbesitzes entsprach in den Städten das korporative Eigentum, die feudale Organisation des Handwerks. Das Eigentum bestand hier hauptsächlich in der Arbeit jedes einzelnen. Die Notwendigkeit der Assoziation gegen den assoziierten Raubadel, das Bedürfnis gemeinsamer Markthallen in einer Zeit, wo der Industrielle zugleich Kaufmann war, die wachsende Konkurrenz der den aufblühenden Städten zuströmenden entlaufenen Leibeignen, die feudale Gliederung des ganzen Landes führten die Zünfte herbei; die allmählich ersparten kleinen Kapitalien einzelner Handwerker und ihre stabile Zahl bei der wachsenden Bevölkerung entwickelten das Gesellen- und Lehrlingsverhältnis, das in den Städten eine ähnliche Hierarchie zustande brachte wie die auf dem Lande."
+    },
+    {
+      "id": "E009",
+      "kind": "paragraph",
+      "location": "p306",
+      "text": "Das Haupteigentum bestand während der Feudalepoche also in Grundeigentum mit daran geketteter Leibeignenarbeit einerseits, und eigner Arbeit mit kleinem, die Arbeit von Gesellen beherrschendem Kapital anderseits. Die Gliederung von beiden war durch die bornierten Produktionsverhältnisse — die geringe und rohe Bodenkultur und die handwerksmäßige Industrie — bedingt. Teilung der Arbeit fand in der Blüte des Feudalismus wenig statt. Jedes Land hatte den Gegensatz von Stadt und Land in sich, die Ständegliederung war allerdings sehr scharf ausgeprägt, aber außer der Scheidung von Fürsten, Adel, Geistlichkeit und Bauern auf dem Lande, und Meistern, Gesellen, Lehrlingen und bald auch Taglöhnerpöbel in den Städten fand keine bedeutende Teilung statt. Im Ackerbau war sie durch die parzellierte Bebauung erschwert, neben der die Hausindustrie der Bauern selbst aufkam, in der Industrie war die Arbeit in den einzelnen Handwerken selbst gar nicht, unter ihnen sehr wenig geteilt. Die Teilung von Industrie und Handel wurde in älteren Städten vorgefunden, entwickelte sich in den neueren erst später, als die Städte unter sich in Beziehung traten."
+    },
+    {
+      "id": "E010",
+      "kind": "paragraph",
+      "location": "p306",
+      "text": "Die Zusammenfassung größerer Länder zu feudalen Königreichen war für den Grundadel wie für die Städte ein Bedürfnis. Die Organisation der herrschenden Klasse, des Adels, hatte daher überall einen Monarchen an der Spitze."
+    }
+  ]
+}
