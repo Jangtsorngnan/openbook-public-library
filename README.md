@@ -18,3 +18,6 @@
 - [公版书目索引](catalog.json)：轻量目录，每本书的 `manifest.json` 提供文件大小与 SHA-256；为将来单本获取及分仓存储准备。
 - Fork 后按 [Skill](https://github.com/Jangtsorngnan/openbook-project/tree/main/Skill) 提交 PR，注明原文、译文、图片来源和公开授权；经审核后合入。未经授权的书稿、私人资料和密钥不得投稿。
 
+## 许可
+
+本仓库中项目作者有权授权的原创内容采用 [MITNC-1.0](LICENSE-MITNC-1.0)；公版原著与第三方内容原有权利状态不变。
