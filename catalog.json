@@ -144,6 +144,56 @@
         "zh",
         "en"
       ]
+    },
+    {
+      "id": "dawn-blossoms-plucked-at-dusk",
+      "path": "朝花夕拾",
+      "title": "朝花夕拾",
+      "author": "鲁迅",
+      "edition": "EN",
+      "tags": [
+        "鲁迅",
+        "周树人",
+        "Lu Xun",
+        "朝花夕拾",
+        "散文",
+        "回忆散文",
+        "文学",
+        "中国文学",
+        "中国现代文学",
+        "童年",
+        "绍兴",
+        "民俗",
+        "旧式教育",
+        "家庭",
+        "阿长",
+        "藤野先生",
+        "范爱农",
+        "五四新文化"
+      ],
+      "bytes": 2333069,
+      "chapter_count": 12,
+      "translation_languages": [
+        "en",
+        "ja"
+      ],
+      "locator": {
+        "kind": "repo-relative",
+        "manifest": "朝花夕拾/manifest.json",
+        "sha256": "08431f1a41ec1b9d8e5e1aa4b2bb5d58c36d05e36f56972ec4577d76712836bf"
+      },
+      "source_language": "zh",
+      "target_language": "en",
+      "edition_languages": {
+        "EN": "en",
+        "JA": "ja"
+      },
+      "description": "鲁迅回忆童年、求学及早年经历的散文集。以故乡风物、民间习俗、旧式教育、亲友与师长为线索，兼有温厚的怀念和锐利的反思。收录小引、十篇正文与后记，附独立英译和日译初稿。",
+      "title_original": "朝花夕拾",
+      "year": 1928,
+      "translation_status": "ai-assisted-draft",
+      "cover": "数据/资源/封面.svg",
+      "source": "鲁迅《朝花夕拾》·1928年结集原作"
     }
   ]
 }

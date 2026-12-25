@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100">
+<rect width="800" height="1100" fill="#31574E"/>
+<path fill="#284941" d="M0 0H43V1100H0z"/>
+<path d="M48 0V1100M89 92H711" stroke="#F3E2BA" opacity=".5" stroke-width="1"/>
+<g fill="none" stroke="#F3E2BA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M130 665Q400 552 670 665" opacity=".65"/>
+  <path d="M210 629A190 190 0 0 1 590 629"/>
+  <path d="M246 629A154 154 0 0 1 554 629" opacity=".65"/>
+  <path d="M407 640Q398 744 330 861M399 711Q460 701 489 656Q441 647 399 711M369 785Q315 764 290 729Q349 725 369 785"/>
+  <path d="M406 633C368 610 357 563 383 544C397 569 405 577 414 598C424 558 442 550 459 563C451 608 429 627 406 633ZM406 633C378 649 345 637 331 602C364 602 384 613 406 633ZM406 633C440 659 471 646 491 615C456 609 431 620 406 633Z"/>
+  <path d="M150 725Q400 688 650 725M194 754Q400 729 606 754M266 783Q400 769 534 783" opacity=".32"/>
+  <path d="M532 535Q544 551 566 552Q547 564 539 582Q524 555 510 553Q524 546 532 535z" opacity=".7"/>
+</g>
+<text x="90" y="205" fill="#FFFAEB" font-family="'Noto Serif CJK SC','Songti SC',SimSun,serif" font-size="86" letter-spacing="7">朝花夕拾</text>
+<text x="92" y="1001" fill="#FFFAEB" font-family="'Noto Serif CJK SC','Songti SC',SimSun,serif" font-size="36">鲁迅</text>
+</svg>

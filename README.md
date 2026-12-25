@@ -7,10 +7,13 @@
 | 克苏鲁的呼唤（1928） | [Project Gutenberg #68283](https://www.gutenberg.org/ebooks/68283) |
 | 星之彩（1927） | [Project Gutenberg #68236](https://www.gutenberg.org/ebooks/68236) |
 | 德意志意识形态（费尔巴哈篇·1926刊本） | [Marx-Engels-Archiv, Band I, pp. 230–306](https://archive.org/details/marx-engels-archiv.-1926.-band-i) |
+| 朝花夕拾（1928） | [维基文库中文原文](https://zh.wikisource.org/wiki/朝花夕拾) |
 
 两部原著作者为 H. P. Lovecraft（1890–1937）；英文公版；两书 V1 为中译，《克苏鲁的呼唤》JA 为完整日译，均为独立 AI 辅助新译初稿，非出版译本，尚未经完整人工校订。封面为自制 SVG。权利依据：[美国版权局](https://www.copyright.gov/what-is-copyright/index.html) · [中国著作权法](https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html)。其他地区须另行核实。
 
 《德意志意识形态》收录1926年刊本序言与费尔巴哈篇至原稿中断处，独立德文直译为中文 V1 与英文 EN，含作者删稿和异文。并非全书，亦非现代校勘版。
+
+《朝花夕拾》收录小引、十篇正文和后记，附独立英译 EN 与日译 JA 初稿。
 
 ## 阅读与贡献
 

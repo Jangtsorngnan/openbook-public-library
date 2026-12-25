@@ -1,0 +1,54 @@
+{
+  "title": "朝花夕拾",
+  "author": "鲁迅",
+  "public_source": "鲁迅《朝花夕拾》·1928年结集原作",
+  "public_tags": [
+    "鲁迅",
+    "周树人",
+    "Lu Xun",
+    "朝花夕拾",
+    "散文",
+    "回忆散文",
+    "文学",
+    "中国文学",
+    "中国现代文学",
+    "童年",
+    "绍兴",
+    "民俗",
+    "旧式教育",
+    "家庭",
+    "阿长",
+    "藤野先生",
+    "范爱农",
+    "五四新文化"
+  ],
+  "source_language": "zh",
+  "target_language": "en",
+  "edition_languages": {
+    "EN": "en",
+    "JA": "ja"
+  },
+  "description": "鲁迅回忆童年、求学及早年经历的散文集。以故乡风物、民间习俗、旧式教育、亲友与师长为线索，兼有温厚的怀念和锐利的反思。收录小引、十篇正文与后记，附独立英译和日译初稿。",
+  "source_edition": {
+    "title": "朝花夕拾",
+    "year": 1928,
+    "source_url": "https://zh.wikisource.org/zh-hans/朝花夕拾",
+    "description": "中文原作于1928年结集出版。维基文库简体转写本，保留原文段落和作者附记；非1928年版逐字影印校勘。"
+  },
+  "edition_metadata": {
+    "EN": {
+      "title": "Morning Blossoms Gathered at Dusk",
+      "translator": "AI-assisted independent English draft",
+      "description": "An independent English translation from the public-domain Chinese text; initial draft, not a published translation.",
+      "coverage": "全书小引、十篇回忆散文和后记；依据同一公版中文原文逐段翻译。"
+    },
+    "JA": {
+      "title": "朝花夕拾",
+      "translator": "AI補助による独自の日本語訳（初稿）",
+      "description": "公有領域の中国語原文から独自に訳した初稿。既刊の日本語訳ではありません。",
+      "coverage": "全书小引、十篇回忆散文和后记；依据同一公版中文原文逐段翻译。"
+    }
+  },
+  "edition": "EN",
+  "start": "C001"
+}
