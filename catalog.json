@@ -32,12 +32,12 @@
       "edition": "V1",
       "translation_status": "ai-assisted-draft",
       "cover": "数据/资源/封面.svg",
-      "bytes": 251364,
+      "bytes": 250408,
       "chapter_count": 3,
       "locator": {
         "kind": "repo-relative",
         "manifest": "克苏鲁的呼唤/manifest.json",
-        "sha256": "2189d215ecb66eb294c5eb5c28e0f4737991c0edcf892100c7488093b4bd36df"
+        "sha256": "b546699418b179d0f2c584714e54bd40af957a36b29614e7294af154dae5e8e2"
       },
       "edition_languages": {
         "V1": "zh",
@@ -80,12 +80,12 @@
       "edition": "V1",
       "translation_status": "ai-assisted-draft",
       "cover": "数据/资源/封面.svg",
-      "bytes": 147193,
+      "bytes": 146039,
       "chapter_count": 1,
       "locator": {
         "kind": "repo-relative",
         "manifest": "星之彩/manifest.json",
-        "sha256": "4dceb562af0df6e97b7a2c29dfcde9e1b49b7cd292eea8d9a80f6de53e69a053"
+        "sha256": "21af43aae8145dd6d70999e28d4a2010a15ff4fcded667a8f742475543810648"
       },
       "edition_languages": {
         "V1": "zh"
@@ -129,12 +129,12 @@
       "edition": "V1",
       "translation_status": "ai-assisted-draft",
       "cover": "数据/资源/封面.svg",
-      "bytes": 494026,
+      "bytes": 494751,
       "chapter_count": 10,
       "locator": {
         "kind": "repo-relative",
         "manifest": "德意志意识形态（费尔巴哈篇·1926刊本）/manifest.json",
-        "sha256": "8fb6a31ff9ed04cb57ad07e7fbfe7c9851dfc7fefedf984c653c4840c84c64d7"
+        "sha256": "453493f4001a9789a0b36efbc4d0514fbdc6498814585412a8fe5b918fe972dc"
       },
       "edition_languages": {
         "V1": "zh",
@@ -171,7 +171,7 @@
         "范爱农",
         "五四新文化"
       ],
-      "bytes": 2333069,
+      "bytes": 2333456,
       "chapter_count": 12,
       "translation_languages": [
         "en",
@@ -180,7 +180,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "朝花夕拾/manifest.json",
-        "sha256": "08431f1a41ec1b9d8e5e1aa4b2bb5d58c36d05e36f56972ec4577d76712836bf"
+        "sha256": "d4a534b2b264c4282da1ca25bbaa08a5fbd04843bdec5b15dc53dbc9085ea665"
       },
       "source_language": "zh",
       "target_language": "en",
@@ -194,6 +194,54 @@
       "translation_status": "ai-assisted-draft",
       "cover": "数据/资源/封面.svg",
       "source": "鲁迅《朝花夕拾》·1928年结集原作"
+    },
+    {
+      "id": "hegel-encyclopaedia-logic-1830",
+      "path": "小逻辑",
+      "title": "小逻辑",
+      "author": "格奥尔格·威廉·弗里德里希·黑格尔",
+      "edition": "V1",
+      "tags": [
+        "哲学",
+        "德国古典哲学",
+        "德国唯心主义",
+        "逻辑学",
+        "黑格尔",
+        "辩证法",
+        "形而上学",
+        "认识论",
+        "存在论",
+        "本质论",
+        "概念论",
+        "哲学全书",
+        "思想史",
+        "西方哲学",
+        "公版书",
+        "Georg Wilhelm Friedrich Hegel"
+      ],
+      "bytes": 2445270,
+      "chapter_count": 8,
+      "translation_languages": [
+        "zh",
+        "en"
+      ],
+      "locator": {
+        "kind": "repo-relative",
+        "manifest": "小逻辑/manifest.json",
+        "sha256": "aaf83b50fb0cbf96aaec9042721edbe1adf03a7da6b8da85c8c0f38e10ad080b"
+      },
+      "source_language": "de",
+      "target_language": "zh",
+      "edition_languages": {
+        "V1": "zh",
+        "EN": "en"
+      },
+      "description": "《哲学科学百科全书纲要》第一部分。三篇序言、导论和逻辑学 §§1–244。黑格尔亲撰正文、说明与亨宁整理讲课附释分离，附释可按节展开；德文原文及独立中、英译本。",
+      "cover": "数据/资源/封面.svg",
+      "title_original": "Enzyklopädie der philosophischen Wissenschaften im Grundrisse: Die Wissenschaft der Logik",
+      "year": 1830,
+      "source": "1830第三版及1840亨宁编订版校勘；德文电子底本据TWA整理",
+      "translation_status": "ai-assisted-reviewed"
     }
   ]
 }

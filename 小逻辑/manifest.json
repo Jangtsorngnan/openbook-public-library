@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "id": "hegel-encyclopaedia-logic-1830",
+  "edition": "V1",
+  "chapters": [
+    "C001",
+    "C002",
+    "C003",
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C008"
+  ],
+  "bytes": 2445270,
+  "files": [
+    {
+      "path": "数据/EN/C001.json",
+      "bytes": 5461,
+      "sha256": "bb7f8ca1dff95b87f3289adddb7b40ab2ce8a3622e581c78b0c6d2aec2cd9aa7"
+    },
+    {
+      "path": "数据/EN/C002.json",
+      "bytes": 40675,
+      "sha256": "8dc2cf4a874bdf16922013a119c94bf1288effbc987318b9252e91cc3992093b"
+    },
+    {
+      "path": "数据/EN/C003.json",
+      "bytes": 12862,
+      "sha256": "9e68d754375f308da34947c934663d1874bfe646e26b0339a670c873835c2357"
+    },
+    {
+      "path": "数据/EN/C004.json",
+      "bytes": 44729,
+      "sha256": "6a9f8b5e53ee0c0956c22c7c1cda21a462f6b98be790cf6c50336ddf41dc6423"
+    },
+    {
+      "path": "数据/EN/C005.json",
+      "bytes": 245689,
+      "sha256": "afedc1c5a37ad9368b519cad9f7c74c9053d4409db5a9c7c820d32844fa7dcd0"
+    },
+    {
+      "path": "数据/EN/C006.json",
+      "bytes": 109253,
+      "sha256": "75ae9da6671c09f581227fa5ba3a524542762ee232fd5bb6cac354492ae79fe9"
+    },
+    {
+      "path": "数据/EN/C007.json",
+      "bytes": 169779,
+      "sha256": "2c5955890f4be20610c735e9d9524ba3ef8d261a6a13d567a934454ff3d1fbb6"
+    },
+    {
+      "path": "数据/EN/C008.json",
+      "bytes": 180036,
+      "sha256": "0312e22e216e9fcfbe5768b22e5b5507e58d27a6bc34f87875c7b7ad713170da"
+    },
+    {
+      "path": "数据/V1/C001.json",
+      "bytes": 4417,
+      "sha256": "b0c3465e321e95efcdd7ee8b1d92ae9f80627334e25e99d4f894ccc660980f5f"
+    },
+    {
+      "path": "数据/V1/C002.json",
+      "bytes": 35234,
+      "sha256": "a29451370f1ee889688d176543e15e859221c34ecec862d0db39b3b1865c0230"
+    },
+    {
+      "path": "数据/V1/C003.json",
+      "bytes": 11307,
+      "sha256": "d282992b96e37856a36b398961b709dcf082c4e54431fac82fb8cd6754011b4a"
+    },
+    {
+      "path": "数据/V1/C004.json",
+      "bytes": 39398,
+      "sha256": "f9e658db7dbc996ea2d4f5c140086b606d71526e59cafe91dafd8cdf5646bc97"
+    },
+    {
+      "path": "数据/V1/C005.json",
+      "bytes": 220200,
+      "sha256": "783fda4c569ef657517a6094d31d8e0f8ed97a13b5e9b776f8122c5e0f09b41f"
+    },
+    {
+      "path": "数据/V1/C006.json",
+      "bytes": 97378,
+      "sha256": "e437f89021423ff7a2fa96c7a3ead6d6fbfbf421afa793b8c51bb35efd3241e0"
+    },
+    {
+      "path": "数据/V1/C007.json",
+      "bytes": 152425,
+      "sha256": "22509ef2fbc2c69ef767ad352f3a5e7b7adc502df7430541ff3afc701751cf09"
+    },
+    {
+      "path": "数据/V1/C008.json",
+      "bytes": 160173,
+      "sha256": "a6e330ddca75b9af1c329720eb75f9f7f4efa578ece1424a477d1142f0aa0b8b"
+    },
+    {
+      "path": "数据/原文/C001.json",
+      "bytes": 6514,
+      "sha256": "a2953e69ab41c349c418741d15a4af3683f6837ebfe131e0d13c536bd74d5b5a"
+    },
+    {
+      "path": "数据/原文/C002.json",
+      "bytes": 44487,
+      "sha256": "ca4fb26804b38912169f2f0b02673f0e438fe7b63315c9e8fbf2ac6ef60f68fe"
+    },
+    {
+      "path": "数据/原文/C003.json",
+      "bytes": 14532,
+      "sha256": "dfa74bcb874d13d2cf1aaaa115b33061ec895d84156cc1a169515c7c4556dfba"
+    },
+    {
+      "path": "数据/原文/C004.json",
+      "bytes": 50493,
+      "sha256": "309e27857bb7f731e2201e15a0ecb9ab827f08dae6a447971f9bc00ab058cd27"
+    },
+    {
+      "path": "数据/原文/C005.json",
+      "bytes": 273905,
+      "sha256": "a4172769fd3c1518f0aca167a9e72d1876c64c285aa8e258f1f3aaf3d78d9337"
+    },
+    {
+      "path": "数据/原文/C006.json",
+      "bytes": 123381,
+      "sha256": "fcbebad6054cf6bc81f167ad215d8fefc565a69785bd26ed1a8968fee3c1cfd5"
+    },
+    {
+      "path": "数据/原文/C007.json",
+      "bytes": 192284,
+      "sha256": "9b1a9b7b54fc2995d842c3f77a79cc3499e494851df7b9916dc12b3df5be33db"
+    },
+    {
+      "path": "数据/原文/C008.json",
+      "bytes": 204931,
+      "sha256": "8a8cd926132e6206a9b3773310d9c0a628af41264324a1a4bebe352170da7f44"
+    },
+    {
+      "path": "数据/参考/版本继承/EN.json",
+      "bytes": 40,
+      "sha256": "599bd4e75679b69700b27c1f72dba7bc05cdf9c45331036e154a42b495e580ab"
+    },
+    {
+      "path": "数据/资源/封面.svg",
+      "bytes": 1747,
+      "sha256": "ab31edf08958d0e15bec71cb31504ebc95b416e6faa1bff9ff92fecc0414924e"
+    },
+    {
+      "path": "数据/项目.json",
+      "bytes": 3940,
+      "sha256": "7788e5833225b3b354909da0b90b7041396f1e8ba608d34734340496aa7a1146"
+    }
+  ]
+}

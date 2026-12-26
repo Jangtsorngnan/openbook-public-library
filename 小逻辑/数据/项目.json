@@ -1,0 +1,96 @@
+{
+  "title": "小逻辑",
+  "author": "格奥尔格·威廉·弗里德里希·黑格尔",
+  "public_tags": [
+    "哲学",
+    "德国古典哲学",
+    "德国唯心主义",
+    "逻辑学",
+    "黑格尔",
+    "辩证法",
+    "形而上学",
+    "认识论",
+    "存在论",
+    "本质论",
+    "概念论",
+    "哲学全书",
+    "思想史",
+    "西方哲学",
+    "公版书",
+    "Georg Wilhelm Friedrich Hegel"
+  ],
+  "source_language": "de",
+  "target_language": "zh",
+  "edition_languages": {
+    "V1": "zh",
+    "EN": "en"
+  },
+  "description": "《哲学科学百科全书纲要》第一部分。三篇序言、导论和逻辑学 §§1–244。黑格尔亲撰正文、说明与亨宁整理讲课附释分离，附释可按节展开；德文原文及独立中、英译本。",
+  "source_edition": {
+    "title": "Enzyklopädie der philosophischen Wissenschaften im Grundrisse (1830), Teil I",
+    "source_url": "https://www.hegel-system.de/de/werke/08/08-01.htm",
+    "description": "电子文本据 Theorie-Werkausgabe 整理，与1830第三版及1840年 Leopold von Henning 编订版校勘。§§1–244正文21677词（19.55%），说明29271词（26.40%），附释59907词（54.04%），合计110855词；序言7070词、原注2696词另计，舍入合计99.99%。已核实修正电子底本五处印本异文。"
+  },
+  "edition_metadata": {
+    "V1": {
+      "title": "小逻辑",
+      "translator": "OpenBook · AI 辅助独立重译",
+      "description": "德文直接独立重译，逐段对照精校并统一术语；正文、说明、附释和原注区分。",
+      "coverage": "三篇序言、§§1–244及附释和原注。",
+      "year": 2026
+    },
+    "EN": {
+      "title": "The Encyclopaedia Logic",
+      "translator": "OpenBook · AI-assisted independent translation",
+      "description": "Independent direct translation from German followed by block-by-block review; authorial remarks and editorial additions are separated.",
+      "coverage": "Three prefaces, §§1–244, additions, and original notes.",
+      "year": 2026
+    }
+  },
+  "reference_editions": [
+    {
+      "title": "Encyklopädie der philosophischen Wissenschaften im Grundrisse",
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "publisher": "Verwaltung des Oßwald'schen Verlags (C. F. Winter)",
+      "year": 1830,
+      "source_url": "https://doi.org/10.3931/e-rara-91779",
+      "description": "第三版，黑格尔生前亲订；用于正文与说明校勘。",
+      "language": "de"
+    },
+    {
+      "title": "Georg Wilhelm Friedrich Hegel's Werke, Band 6: Die Logik",
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "editor": "Leopold von Henning",
+      "publisher": "Duncker und Humblot",
+      "year": 1840,
+      "source_url": "https://hegel.net/hegelwerke/Hegel_Werke_Bd06_Enzyklopaedie_Bd1_Logik_1aufl_1840.pdf",
+      "description": "友人版，亨宁据黑格尔授课材料编订附释；用于核查附释文本和顺序。",
+      "language": "de"
+    },
+    {
+      "title": "哲学科学百科全书 I：逻辑学",
+      "translator": "先刚",
+      "year": 2023,
+      "description": "当代术语参照之一，不复用译文。",
+      "language": "zh"
+    },
+    {
+      "title": "The Encyclopaedia Logic",
+      "translator": "T. F. Geraets; W. A. Suchting; H. S. Harris",
+      "publisher": "Hackett",
+      "year": 1991,
+      "source_url": "https://hackettpublishing.com/philosophy/the-encyclopaedia-logic",
+      "description": "当代英译术语参考，不复用译文。",
+      "language": "en"
+    },
+    {
+      "title": "德语区康德、黑格尔哲学研究翻译指令（beta2.0）",
+      "author": "Walt",
+      "year": 2025,
+      "source_url": "https://www.douban.com/group/topic/315582117/",
+      "description": "仅参考术语译名；参照当代权威译本比较备选，保持 OpenBook 文风。",
+      "language": "zh"
+    }
+  ],
+  "edition": "V1"
+}

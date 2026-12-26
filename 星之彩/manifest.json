@@ -5,7 +5,7 @@
   "chapters": [
     "C001"
   ],
-  "bytes": 147193,
+  "bytes": 146039,
   "files": [
     {
       "path": "数据/V1/C001.json",
@@ -19,8 +19,8 @@
     },
     {
       "path": "数据/资源/封面.svg",
-      "bytes": 2925,
-      "sha256": "c765876471c7212a30e95e161b9e95dd869f767e43cd951b1b16346bc5156afc"
+      "bytes": 1771,
+      "sha256": "4db5c05dc27e669e19aca094468a529d83ef503331883901ecc1e2b51d828889"
     },
     {
       "path": "数据/项目.json",
