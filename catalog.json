@@ -219,7 +219,7 @@
         "公版书",
         "Georg Wilhelm Friedrich Hegel"
       ],
-      "bytes": 2445270,
+      "bytes": 2445253,
       "chapter_count": 8,
       "translation_languages": [
         "zh",
@@ -228,7 +228,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "小逻辑/manifest.json",
-        "sha256": "aaf83b50fb0cbf96aaec9042721edbe1adf03a7da6b8da85c8c0f38e10ad080b"
+        "sha256": "1a0a0d052f33b3a61b3511bbb730d6eef75cacc60419ee19c252ec38816130da"
       },
       "source_language": "de",
       "target_language": "zh",

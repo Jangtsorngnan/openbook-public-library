@@ -12,7 +12,7 @@
     "C007",
     "C008"
   ],
-  "bytes": 2445270,
+  "bytes": 2445253,
   "files": [
     {
       "path": "数据/EN/C001.json",
@@ -141,8 +141,8 @@
     },
     {
       "path": "数据/资源/封面.svg",
-      "bytes": 1747,
-      "sha256": "ab31edf08958d0e15bec71cb31504ebc95b416e6faa1bff9ff92fecc0414924e"
+      "bytes": 1730,
+      "sha256": "7759c756239edf9b768e5b1d54f8a15f30e96438243e47b597ab596c3acb1d66"
     },
     {
       "path": "数据/项目.json",
