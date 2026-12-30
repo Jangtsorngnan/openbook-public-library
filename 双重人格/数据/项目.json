@@ -1,0 +1,55 @@
+{
+  "title": "双重人格",
+  "author": "费奥多尔·米哈伊洛维奇·陀思妥耶夫斯基",
+  "public_source": "陀思妥耶夫斯基《Двойник》（1846初刊，1866修订）俄文原著；Russian Virtual Library 转录版本",
+  "public_tags": [
+    "陀思妥耶夫斯基",
+    "Dostoevsky",
+    "Достоевский",
+    "Двойник",
+    "The Double",
+    "双重人格",
+    "二重身",
+    "俄罗斯文学",
+    "十九世纪文学",
+    "中篇小说",
+    "彼得堡",
+    "官僚主义",
+    "自我认同",
+    "身份",
+    "孤独",
+    "心理文学",
+    "社会讽刺",
+    "俄国现实主义"
+  ],
+  "source_language": "ru",
+  "target_language": "zh",
+  "edition_languages": {
+    "V1": "zh",
+    "EN": "en"
+  },
+  "description": "又译《二重身》，副标题“彼得堡长诗”。俄国文官戈利亚德金遇见另一个与自己外貌和姓名完全相同的人，社会羞辱、自我认同及现实与幻觉的界线由此纠缠。 收录十三章俄文原著和独立中英双译初稿。",
+  "source_edition": {
+    "title": "Двойник. Петербургская поэма",
+    "publisher": "Наука（РВБ 电子转录所据集本）",
+    "pages": "147–294",
+    "source_url": "https://ru.wikisource.org/wiki/Двойник_(Достоевский)",
+    "description": "俄文维基文库转录自 Russian Virtual Library（РВБ）十五卷作品集第一卷。原作1846年初刊，1866年修订。此数字底本非1866年印本逐字影印校勘。剔除现代编者与平台注释；保留作者的十三章叙事、书信签名与诗行。"
+  },
+  "edition_metadata": {
+    "V1": {
+      "title": "双重人格",
+      "translator": "AI 辅助俄文独立中译初稿",
+      "description": "直接由俄文原文独立新译；非既有出版译本。经独立抽校，非全量人工精校。",
+      "coverage": "全书13章，770个正文单元"
+    },
+    "EN": {
+      "title": "The Double: A Petersburg Poem",
+      "translator": "AI-assisted independent English draft",
+      "description": "Independent AI-assisted translation directly from Russian, not a previously published translation; independently spot-checked, not a full manual line-by-line revision.",
+      "coverage": "全书13章，770个正文单元"
+    }
+  },
+  "edition": "V1",
+  "start": "C001"
+}

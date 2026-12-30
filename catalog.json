@@ -338,6 +338,106 @@
       "title_original": "Игрок",
       "year": 1866,
       "source": "Сочинения Ф. М. Достоевского, т. III (1866) · 俄文维基文库转录"
+    },
+    {
+      "id": "dostoevsky-the-eternal-husband",
+      "path": "永远的丈夫",
+      "title": "永远的丈夫",
+      "author": "费奥多尔·米哈伊洛维奇·陀思妥耶夫斯基",
+      "edition": "V1",
+      "tags": [
+        "陀思妥耶夫斯基",
+        "Достоевский",
+        "Dostoevsky",
+        "俄罗斯文学",
+        "俄国文学",
+        "世界文学",
+        "外国文学",
+        "19世纪文学",
+        "中篇小说",
+        "心理小说",
+        "现实主义",
+        "婚姻",
+        "嫉妒",
+        "爱情",
+        "人性",
+        "俄语",
+        "The Eternal Husband",
+        "Вечный муж"
+      ],
+      "bytes": 1289146,
+      "chapter_count": 17,
+      "translation_languages": [
+        "en",
+        "zh"
+      ],
+      "locator": {
+        "kind": "repo-relative",
+        "manifest": "永远的丈夫/manifest.json",
+        "sha256": "7e51fa2e880397543327e2c80c230094bc11e229a51a54a10b149be5f5a4f24c"
+      },
+      "source_language": "ru",
+      "target_language": "zh",
+      "edition_languages": {
+        "V1": "zh",
+        "EN": "en"
+      },
+      "description": "1870年发表的中篇小说，围绕韦利恰尼诺夫与丧妻的特鲁索茨基之间的纠缠，展现婚姻、嫉妒、复仇与心理矛盾。",
+      "translation_status": "ai-assisted-draft",
+      "cover": "数据/资源/封面.svg",
+      "title_original": "Вечный муж",
+      "year": 1870,
+      "source": "Русский вестник (1870) · 俄文维基文库与俄罗斯虚拟图书馆电子本对校"
+    },
+    {
+      "id": "dostoevsky-the-double",
+      "path": "双重人格",
+      "title": "双重人格",
+      "author": "费奥多尔·米哈伊洛维奇·陀思妥耶夫斯基",
+      "edition": "V1",
+      "tags": [
+        "陀思妥耶夫斯基",
+        "Dostoevsky",
+        "Достоевский",
+        "Двойник",
+        "The Double",
+        "双重人格",
+        "二重身",
+        "俄罗斯文学",
+        "十九世纪文学",
+        "中篇小说",
+        "彼得堡",
+        "官僚主义",
+        "自我认同",
+        "身份",
+        "孤独",
+        "心理文学",
+        "社会讽刺",
+        "俄国现实主义"
+      ],
+      "bytes": 1452781,
+      "chapter_count": 13,
+      "translation_languages": [
+        "en",
+        "zh"
+      ],
+      "locator": {
+        "kind": "repo-relative",
+        "manifest": "双重人格/manifest.json",
+        "sha256": "d2cd5a7dee7cab073e011b619411e588cb388d5d0033aaec74821019ab998d2a"
+      },
+      "source_language": "ru",
+      "target_language": "zh",
+      "edition_languages": {
+        "V1": "zh",
+        "EN": "en"
+      },
+      "description": "又译《二重身》，副标题“彼得堡长诗”。俄国文官戈利亚德金遇见另一个与自己外貌和姓名完全相同的人，社会羞辱、自我认同及现实与幻觉的界线由此纠缠。 收录十三章俄文原著和独立中英双译初稿。",
+      "translation_status": "ai-assisted-draft",
+      "cover": "数据/资源/封面.svg",
+      "title_original": "Двойник",
+      "year": 1866,
+      "source": "1866 作者修订版 · 俄文维基文库转录"
     }
   ]
 }

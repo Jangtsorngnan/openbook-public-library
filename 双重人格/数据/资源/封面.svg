@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1100" viewBox="0 0 800 1100">
+<title>双重人格</title>
+<defs><pattern id="cloth" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0H8M0 0V8" stroke="#DBC9A6" stroke-width=".55" opacity=".06"/></pattern></defs>
+<rect width="800" height="1100" fill="#34434C"/><rect width="800" height="1100" fill="url(#cloth)"/>
+<path d="M0 0H38V1100H0Z" fill="#10191b" opacity=".23"/><path d="M39 0V1100" stroke="#DBC9A6" opacity=".23"/>
+<path d="M103 82H697M103 1002H697" stroke="#DBC9A6" stroke-width="1.5" opacity=".5"/>
+<g fill="#F9F1DF" font-family="Noto Serif CJK SC, Source Han Serif SC, Songti SC, SimSun, serif" font-weight="600"><text x="103" y="176" font-size="86" letter-spacing="3">双重人格</text></g>
+<text x="107" y="233" fill="#DBC9A6" font-family="Noto Serif CJK SC, Georgia, serif" font-size="27" letter-spacing=".5">Двойник · The Double</text>
+<g fill="none" stroke="#DBC9A6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M400 434V791 M218 791H582" opacity=".38"/>
+<path d="M360 475C300 467 263 518 274 570L255 603L276 608L277 635Q284 659 309 658V698Q285 705 241 746H360" stroke-width="3.1"/>
+<path d="M440 475C500 467 537 518 526 570L545 603L524 608L523 635Q516 659 491 658V698Q515 705 559 746H440" stroke-width="3.1"/>
+<path d="M360 475Q397 496 389 545 M440 475Q403 496 411 545 M360 746V775 M440 746V775" opacity=".75"/>
+<rect x="194" y="410" width="412" height="418" rx="200" opacity=".34"/>
+</g>
+<text x="107" y="963" fill="#F9F1DF" font-family="Noto Serif CJK SC, Songti SC, SimSun, serif" font-weight="500" font-size="33" letter-spacing="2">陀思妥耶夫斯基</text>
+</svg>

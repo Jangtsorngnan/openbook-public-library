@@ -1,0 +1,63 @@
+{
+  "title": "永远的丈夫",
+  "author": "费奥多尔·米哈伊洛维奇·陀思妥耶夫斯基",
+  "public_tags": [
+    "陀思妥耶夫斯基",
+    "Достоевский",
+    "Dostoevsky",
+    "俄罗斯文学",
+    "俄国文学",
+    "世界文学",
+    "外国文学",
+    "19世纪文学",
+    "中篇小说",
+    "心理小说",
+    "现实主义",
+    "婚姻",
+    "嫉妒",
+    "爱情",
+    "人性",
+    "俄语",
+    "The Eternal Husband",
+    "Вечный муж"
+  ],
+  "source_language": "ru",
+  "target_language": "zh",
+  "edition_languages": {
+    "V1": "zh",
+    "EN": "en"
+  },
+  "description": "1870年发表的中篇小说，围绕韦利恰尼诺夫与丧妻的特鲁索茨基之间的纠缠，展现婚姻、嫉妒、复仇与心理矛盾。",
+  "source_edition": {
+    "title": "Вечный муж: Рассказ",
+    "source_url": "https://ru.wikisource.org/wiki/Вечный_муж_(Достоевский)",
+    "description": "维基文库署名来源 az.lib.ru；作品首次刊于《Заря》1870年1—2月，1871年单行本作者修订。电子底本具体刊本不明。与俄罗斯虚拟文学图书馆十五卷本第八卷全部17章校对，忽略空白、标点、大小写及ё/е后正文数字字母序列逐章完全一致（含诗句，排除注码）；两条法文脚注也一致。"
+  },
+  "edition_metadata": {
+    "V1": {
+      "title": "永远的丈夫",
+      "translator": "开放书库 AI 辅助译制",
+      "description": "从俄文原文直接翻译的AI辅助独立初译；经独立抽校，非全量人工精校。",
+      "coverage": "全17章，包括原文2条脚注。"
+    },
+    "EN": {
+      "title": "The Eternal Husband",
+      "translator": "OpenBook AI-assisted translation",
+      "description": "AI-assisted independent translation directly from Russian; independently spot-checked, not a full manual line-by-line revision.",
+      "coverage": "Complete 17 chapters, including both source footnotes."
+    }
+  },
+  "reference_editions": [
+    {
+      "title": "Собрание сочинений в 15 томах. Т. 8. Вечный муж",
+      "publisher": "Наука. Ленинградское отделение",
+      "year": 1990,
+      "pages": "5—138",
+      "source_url": "https://rvb.ru/dostoevski/01text/vol8/32-01.htm",
+      "description": "俄罗斯虚拟文学图书馆电子学术版，逐章文本校对，不收录现代编辑评论。",
+      "language": "ru"
+    }
+  ],
+  "edition": "V1",
+  "start": "C001"
+}
