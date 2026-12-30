@@ -1,0 +1,55 @@
+{
+  "title": "温顺的女人",
+  "author": "费奥多尔·米哈伊洛维奇·陀思妥耶夫斯基",
+  "public_source": "Ф. М. Достоевский, «Кроткая», «Дневник писателя», ноябрь 1876",
+  "public_tags": [
+    "陀思妥耶夫斯基",
+    "Fyodor Dostoevsky",
+    "Кроткая",
+    "A Gentle Creature",
+    "俄罗斯文学",
+    "俄国文学",
+    "小说",
+    "中篇小说",
+    "心理小说",
+    "19世纪文学",
+    "独白",
+    "婚姻",
+    "孤独",
+    "权力",
+    "悲剧",
+    "贫困",
+    "公版书"
+  ],
+  "source_language": "ru",
+  "target_language": "zh",
+  "edition_languages": {
+    "V1": "zh",
+    "EN": "en"
+  },
+  "description": "一个当铺老板在妻子死后向想象中的听众作独白，在自我辩护、指责与回忆中逼近婚姻悲剧的真相。收录作者序、正文两章十节，俄文原文与直接中、英译本。",
+  "source_edition": {
+    "title": "Кроткая. Фантастический рассказ",
+    "year": 1876,
+    "source_url": "https://ru.wikisource.org/wiki/Кроткая_(Достоевский)",
+    "description": "初刊于《作家日记》1876年11月号。维基文库现代正字法转录本，与 ilibrary.ru 的11节电子文本核对。正文异文以维基文库为准，修正两处明显讹字；去除网站版权模板及两处后加的外语释义注号。未作初刊影印逐字校勘。"
+  },
+  "edition_metadata": {
+    "V1": {
+      "title": "温顺的女人",
+      "translator": "OpenBook · AI 辅助独立翻译",
+      "description": "从俄文原文直接翻译，保留作者的独白、语气、复沓与心理转折。",
+      "coverage": "作者序及正文两章十节。",
+      "year": 2026
+    },
+    "EN": {
+      "title": "A Gentle Creature",
+      "translator": "OpenBook · AI-assisted independent translation",
+      "description": "Independently translated directly from Russian, preserving the narrator’s speech rhythms, repetitions, and changes in tone.",
+      "coverage": "Author’s preface and both chapters, all ten sections.",
+      "year": 2026
+    }
+  },
+  "edition": "V1",
+  "start": "C001"
+}

@@ -242,6 +242,55 @@
       "year": 1830,
       "source": "1830第三版及1840亨宁编订版校勘；德文电子底本据TWA整理",
       "translation_status": "ai-assisted-reviewed"
+    },
+    {
+      "id": "dostoevsky-a-gentle-creature",
+      "path": "温顺的女人",
+      "title": "温顺的女人",
+      "author": "费奥多尔·米哈伊洛维奇·陀思妥耶夫斯基",
+      "edition": "V1",
+      "tags": [
+        "陀思妥耶夫斯基",
+        "Fyodor Dostoevsky",
+        "Кроткая",
+        "A Gentle Creature",
+        "俄罗斯文学",
+        "俄国文学",
+        "小说",
+        "中篇小说",
+        "心理小说",
+        "19世纪文学",
+        "独白",
+        "婚姻",
+        "孤独",
+        "权力",
+        "悲剧",
+        "贫困",
+        "公版书"
+      ],
+      "bytes": 352629,
+      "chapter_count": 11,
+      "translation_languages": [
+        "en",
+        "zh"
+      ],
+      "locator": {
+        "kind": "repo-relative",
+        "manifest": "温顺的女人/manifest.json",
+        "sha256": "bcfad5042a6e5eb25fc85a566f9a797a3e2206dc9286bf58de51b54f5aea860c"
+      },
+      "source_language": "ru",
+      "target_language": "zh",
+      "edition_languages": {
+        "V1": "zh",
+        "EN": "en"
+      },
+      "description": "一个当铺老板在妻子死后向想象中的听众作独白，在自我辩护、指责与回忆中逼近婚姻悲剧的真相。收录作者序、正文两章十节，俄文原文与直接中、英译本。",
+      "translation_status": "ai-assisted-draft",
+      "cover": "数据/资源/封面.svg",
+      "title_original": "Кроткая",
+      "year": 1876,
+      "source": "Дневник писателя, ноябрь 1876 · 俄文维基文库（参校 ilibrary.ru）"
     }
   ]
 }

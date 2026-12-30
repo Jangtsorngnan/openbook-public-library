@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "id": "dostoevsky-a-gentle-creature",
+  "edition": "V1",
+  "chapters": [
+    "C001",
+    "C002",
+    "C003",
+    "C004",
+    "C005",
+    "C006",
+    "C007",
+    "C008",
+    "C009",
+    "C010",
+    "C011"
+  ],
+  "bytes": 352629,
+  "files": [
+    {
+      "path": "数据/EN/C001.json",
+      "bytes": 3156,
+      "sha256": "e10da216ea723a82681a1d08b1430cb2900f21ff4d5abd904622b18fdcb1bfc4"
+    },
+    {
+      "path": "数据/EN/C002.json",
+      "bytes": 12727,
+      "sha256": "cf7a86112ac0d4894bcb5fee60491da51f501f1429cb1c067e4d3ebc4d7e7592"
+    },
+    {
+      "path": "数据/EN/C003.json",
+      "bytes": 8736,
+      "sha256": "9147677be156dcdf9c65019990add5dee5f68da36369d3c3ac3b3844596e064d"
+    },
+    {
+      "path": "数据/EN/C004.json",
+      "bytes": 6492,
+      "sha256": "e8c91f60d2bffc44120df2fb0531e4916e605e94007ea89c97f5abe78ff37300"
+    },
+    {
+      "path": "数据/EN/C005.json",
+      "bytes": 7884,
+      "sha256": "db5a04274c9848ef679331afe1b163fa4025aa486c4cda7310d4d71a618e09ad"
+    },
+    {
+      "path": "数据/EN/C006.json",
+      "bytes": 12180,
+      "sha256": "a4377f988e4c43248b40aeffeae28fdac11750374f1679cdcc5add4278cec067"
+    },
+    {
+      "path": "数据/EN/C007.json",
+      "bytes": 5782,
+      "sha256": "21710020890d991f05553253051374a3f533ec410cd1cee954847f29f16c994d"
+    },
+    {
+      "path": "数据/EN/C008.json",
+      "bytes": 11630,
+      "sha256": "707bdbc9a11cbd21bb97a2aabc4d6cbe931a61c487a13794eb19bcd87c353e4d"
+    },
+    {
+      "path": "数据/EN/C009.json",
+      "bytes": 10799,
+      "sha256": "4e305776fdadc723c8efdeaa348bff7c25ee047bab47237faa04129d4fb399d8"
+    },
+    {
+      "path": "数据/EN/C010.json",
+      "bytes": 9560,
+      "sha256": "654254102f054eb7a2fdfcdd9012fdf47c7eb9ec3d0de28f3dbd0df92cf349ff"
+    },
+    {
+      "path": "数据/EN/C011.json",
+      "bytes": 7362,
+      "sha256": "f853c74443c2e4b7713f64e9f7684cf51cba96cbc8e8b1e4f214867918cc9519"
+    },
+    {
+      "path": "数据/V1/C001.json",
+      "bytes": 2838,
+      "sha256": "e4fecd641a8ef108f19b62fd44953d38a6a9078e14a5e51bb6b263ba77aff2bb"
+    },
+    {
+      "path": "数据/V1/C002.json",
+      "bytes": 12090,
+      "sha256": "446f96b05afad7e543ab9b5f4f896cd52a4d445362ea1d41af31ee30c22a1490"
+    },
+    {
+      "path": "数据/V1/C003.json",
+      "bytes": 8225,
+      "sha256": "295615f3934c877b27b3a256258096cbc76738ff1d513729d203413b16b6e11e"
+    },
+    {
+      "path": "数据/V1/C004.json",
+      "bytes": 6278,
+      "sha256": "6ff0cdb1d49913cae943fca3ff7d07096e6adf53e5a42f3eaa995fcce0daed74"
+    },
+    {
+      "path": "数据/V1/C005.json",
+      "bytes": 7343,
+      "sha256": "6c1313a98d150c7d4efe7da924173d79789a8fdc25aefc6ac1c1d7d81b026f42"
+    },
+    {
+      "path": "数据/V1/C006.json",
+      "bytes": 11440,
+      "sha256": "73f2633eabbfe9ea2441a36917bbd8a6c45c88ae115d8302f56952d02e9a0132"
+    },
+    {
+      "path": "数据/V1/C007.json",
+      "bytes": 5377,
+      "sha256": "881a742a74b76e4c9ae9102b203e8b31d982419fa7e929747f8e584853886406"
+    },
+    {
+      "path": "数据/V1/C008.json",
+      "bytes": 10836,
+      "sha256": "06059cb63845bab956909a98f31cf7f73da5e0e046ee60d48ce94884c8879f9d"
+    },
+    {
+      "path": "数据/V1/C009.json",
+      "bytes": 10325,
+      "sha256": "e554fc558cea6041166da8f5369eb1eee375a16ab9c1c885859d6a6db3a16764"
+    },
+    {
+      "path": "数据/V1/C010.json",
+      "bytes": 8912,
+      "sha256": "6cc0a9cfac9527f062618c8fffda02f2ca731f9ca79595e4a37a0ef7902de647"
+    },
+    {
+      "path": "数据/V1/C011.json",
+      "bytes": 7111,
+      "sha256": "1803bd2424418713c93d69bbc7088d76ca5a9ffc66252278511eb4ceacaa3a0c"
+    },
+    {
+      "path": "数据/原文/C001.json",
+      "bytes": 5458,
+      "sha256": "0e62bfe300089dac1f7fdc3508c7fd8ac514c63de6f05353cfbfa816a47a468b"
+    },
+    {
+      "path": "数据/原文/C002.json",
+      "bytes": 22511,
+      "sha256": "525c53eaea76242c0f30d679aa171dc12504e1c2f93e3d2537ef0a22c41910d5"
+    },
+    {
+      "path": "数据/原文/C003.json",
+      "bytes": 13384,
+      "sha256": "c8805fbcb4ab4cf03be8ddda6fee8f0a24e0ecb8e4e6566157ce653ab3302a94"
+    },
+    {
+      "path": "数据/原文/C004.json",
+      "bytes": 10573,
+      "sha256": "33a0022709039108df9c18992db200138460ae61af9259e03e99a295e62ecd9a"
+    },
+    {
+      "path": "数据/原文/C005.json",
+      "bytes": 12163,
+      "sha256": "6aaff0fd05c9a7936e6b6c1b97a6f6fe8217b3e3816d3d2acfe2d47983925f1a"
+    },
+    {
+      "path": "数据/原文/C006.json",
+      "bytes": 20912,
+      "sha256": "c3dcb8f2487801f102e11e70ae2a0561386de534df0b0563618485e206539e59"
+    },
+    {
+      "path": "数据/原文/C007.json",
+      "bytes": 10085,
+      "sha256": "1c39bb159467325031989437ef5ad5379fb684834216a734189a388416f83351"
+    },
+    {
+      "path": "数据/原文/C008.json",
+      "bytes": 19067,
+      "sha256": "ef291e0f5a6421ccb53b51aecc307955008494d8ae6ddeae5d4cad3d9f639b89"
+    },
+    {
+      "path": "数据/原文/C009.json",
+      "bytes": 18992,
+      "sha256": "938c6648cc7c720a533a6ab490eb0478a73bb390941ded2d1dd4e59da36bc85f"
+    },
+    {
+      "path": "数据/原文/C010.json",
+      "bytes": 15781,
+      "sha256": "517e9ff411d9dce796832372732aef918c2a2d73485712a8119d0d6cf64c5338"
+    },
+    {
+      "path": "数据/原文/C011.json",
+      "bytes": 12748,
+      "sha256": "a7bc65fc59e524c97d48ca38d39e5c7f5eb4ce8376754f7302763297d9e58983"
+    },
+    {
+      "path": "数据/资源/封面.svg",
+      "bytes": 1692,
+      "sha256": "157c777bd1405c45ee9be5d8088875eeaf0ecdba1a8c761b2ae2d73d2fef862b"
+    },
+    {
+      "path": "数据/项目.json",
+      "bytes": 2180,
+      "sha256": "684e04c6f24dc7cc8abdcb58eb34c58f9d34c4637202db1998d49b47766b0c0b"
+    }
+  ]
+}
