@@ -291,6 +291,53 @@
       "title_original": "Кроткая",
       "year": 1876,
       "source": "Дневник писателя, ноябрь 1876 · 俄文维基文库（参校 ilibrary.ru）"
+    },
+    {
+      "id": "dostoevsky-the-gambler",
+      "path": "赌徒",
+      "title": "赌徒",
+      "author": "费奥多尔·米哈伊洛维奇·陀思妥耶夫斯基",
+      "edition": "V1",
+      "tags": [
+        "陀思妥耶夫斯基",
+        "Достоевский",
+        "Dostoevsky",
+        "俄罗斯文学",
+        "俄国文学",
+        "外国文学",
+        "文学",
+        "小说",
+        "中篇小说",
+        "赌博",
+        "轮盘赌",
+        "爱情",
+        "欲望",
+        "心理",
+        "现实主义"
+      ],
+      "bytes": 1305601,
+      "chapter_count": 17,
+      "translation_languages": [
+        "en",
+        "zh"
+      ],
+      "locator": {
+        "kind": "repo-relative",
+        "manifest": "赌徒/manifest.json",
+        "sha256": "3bf1746de7225c14571a8da78c632e93db9704a49d89ccc0ba56d7ef83f7a23c"
+      },
+      "source_language": "ru",
+      "target_language": "zh",
+      "edition_languages": {
+        "V1": "zh",
+        "EN": "en"
+      },
+      "description": "陀思妥耶夫斯基1866年中篇小说，以青年家庭教师阿列克谢·伊万诺维奇的第一人称手记为体，书写欧洲赌城里的赌局、欲望、自尊、金钱和自我毁灭。",
+      "translation_status": "ai-assisted-draft",
+      "cover": "数据/资源/封面.svg",
+      "title_original": "Игрок",
+      "year": 1866,
+      "source": "Сочинения Ф. М. Достоевского, т. III (1866) · 俄文维基文库转录"
     }
   ]
 }

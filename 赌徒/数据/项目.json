@@ -1,0 +1,62 @@
+{
+  "title": "赌徒",
+  "author": "费奥多尔·米哈伊洛维奇·陀思妥耶夫斯基",
+  "public_source": "Игрок: Из записок молодого человека, 1866; русская Викитека, текст сверён с изданием 1957 г.",
+  "public_tags": [
+    "陀思妥耶夫斯基",
+    "Достоевский",
+    "Dostoevsky",
+    "俄罗斯文学",
+    "俄国文学",
+    "外国文学",
+    "文学",
+    "小说",
+    "中篇小说",
+    "赌博",
+    "轮盘赌",
+    "爱情",
+    "欲望",
+    "心理",
+    "现实主义"
+  ],
+  "source_language": "ru",
+  "target_language": "zh",
+  "edition_languages": {
+    "V1": "zh",
+    "EN": "en"
+  },
+  "description": "陀思妥耶夫斯基1866年中篇小说，以青年家庭教师阿列克谢·伊万诺维奇的第一人称手记为体，书写欧洲赌城里的赌局、欲望、自尊、金钱和自我毁灭。",
+  "source_edition": {
+    "title": "Игрок : Из записок молодого человека（Викитека）",
+    "publisher": "Собрание сочинений в десяти томах, Москва, Художественная литература（维基文库据此校核）",
+    "year": 1957,
+    "source_url": "https://ru.wikisource.org/wiki/Игрок_(Достоевский)",
+    "description": "首刊于1866年斯捷洛夫斯基全集第三卷；采用俄文维基文库现代正字法转录，站方标明以1957年十卷本校核。页面外语释义不照录，语义在新译正文中保留，初版扫描未逐页核校。"
+  },
+  "edition_metadata": {
+    "V1": {
+      "title": "赌徒",
+      "translator": "OpenBook AI 辅助译制",
+      "description": "基于俄文原作逐段直接翻译，AI辅助译制；结构核验并经独立抽校，非全量人工逐句精校。",
+      "coverage": "全17章，1023个原文对应块。"
+    },
+    "EN": {
+      "title": "The Gambler",
+      "translator": "OpenBook AI-assisted translation",
+      "description": "Direct AI-assisted translation from Russian; structurally validated and independently spot-checked, not fully line-edited by a human.",
+      "coverage": "All 17 chapters; 1,023 aligned blocks."
+    }
+  },
+  "reference_editions": [
+    {
+      "title": "Игрок : Роман : (Из записок молодого человека)",
+      "publisher": "Ф. Стелловский",
+      "year": 1866,
+      "source_url": "https://rusneb.ru/catalog/000199_000009_003568292/",
+      "description": "俄罗斯国家电子图书馆初版扫描书目，仅作为版本参照。尚未逐页核校。",
+      "language": "ru"
+    }
+  ],
+  "edition": "V1",
+  "start": "C001"
+}
