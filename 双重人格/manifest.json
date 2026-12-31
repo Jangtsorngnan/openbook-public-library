@@ -20,132 +20,132 @@
   "bytes": 1452781,
   "files": [
     {
-      "path": "数据/EN/C001.json",
+      "path": "数据/译文/en/EN/C001.json",
       "bytes": 15254,
       "sha256": "250dfc4fb9eb3c94495032371d5c41f5d096cba69f8f6c0f8d9166776e92b6c5"
     },
     {
-      "path": "数据/EN/C002.json",
+      "path": "数据/译文/en/EN/C002.json",
       "bytes": 24111,
       "sha256": "e33b5dc5e8731103258b2d92d558dbce280b982d4760ff28ffb4624436402dc3"
     },
     {
-      "path": "数据/EN/C003.json",
+      "path": "数据/译文/en/EN/C003.json",
       "bytes": 18884,
       "sha256": "d49b7370472a9a36256c0350104a2265b4a81cc6ccdb6e24a01332e4de1f0482"
     },
     {
-      "path": "数据/EN/C004.json",
+      "path": "数据/译文/en/EN/C004.json",
       "bytes": 30224,
       "sha256": "9acc0818dac476bcf3c16c0ce268a62d8de511ebcfe29a02c81aa621508fc8ce"
     },
     {
-      "path": "数据/EN/C005.json",
+      "path": "数据/译文/en/EN/C005.json",
       "bytes": 19139,
       "sha256": "3214b0080502ff8921aac378ba816d39f9a904f5e4a75587b8189ad14e7df4de"
     },
     {
-      "path": "数据/EN/C006.json",
+      "path": "数据/译文/en/EN/C006.json",
       "bytes": 30242,
       "sha256": "5cfdb988bf58cd4392037db708a58c2b3d42d0a252035a3ad599e172c1f2fc8d"
     },
     {
-      "path": "数据/EN/C007.json",
+      "path": "数据/译文/en/EN/C007.json",
       "bytes": 21091,
       "sha256": "1912b070bbb91fb46a86308931e96c9b0d1031813985d81036c873fec7e09c1f"
     },
     {
-      "path": "数据/EN/C008.json",
+      "path": "数据/译文/en/EN/C008.json",
       "bytes": 32277,
       "sha256": "bb3a39a5bc00e4bf8464fd5b52ae17d46d6017f3e14d9e8546c15cde3d86ac99"
     },
     {
-      "path": "数据/EN/C009.json",
+      "path": "数据/译文/en/EN/C009.json",
       "bytes": 44346,
       "sha256": "2296c9f4711be32854420bfc4bee65306481fc31ec14f3ed544a124f2412cce9"
     },
     {
-      "path": "数据/EN/C010.json",
+      "path": "数据/译文/en/EN/C010.json",
       "bytes": 50909,
       "sha256": "ea4908e599ff4dca50e65ead978ff595a69fdd79d9fecf9f36f94fa29ced695a"
     },
     {
-      "path": "数据/EN/C011.json",
+      "path": "数据/译文/en/EN/C011.json",
       "bytes": 26035,
       "sha256": "7b3cedccf98645dc05beb024e4de03a1a219f873af1c68d6bade705feaf1bc3e"
     },
     {
-      "path": "数据/EN/C012.json",
+      "path": "数据/译文/en/EN/C012.json",
       "bytes": 30047,
       "sha256": "9d4a138455f55326000243a8a3902270cd7f4020ccb310955865080011618775"
     },
     {
-      "path": "数据/EN/C013.json",
+      "path": "数据/译文/en/EN/C013.json",
       "bytes": 36867,
       "sha256": "6a7ac0705581f4475767b42368f216bbad85f6dea873434312d087280d7b7745"
     },
     {
-      "path": "数据/V1/C001.json",
+      "path": "数据/译文/zh/V1/C001.json",
       "bytes": 13786,
       "sha256": "2e3b4dd192515828cabca924aff9afd3c5b8bc86e76db50c9be051da3f95785d"
     },
     {
-      "path": "数据/V1/C002.json",
+      "path": "数据/译文/zh/V1/C002.json",
       "bytes": 25327,
       "sha256": "2f5546e9c1ef79bc7c1d6be90f5f91674d422098f3f05df8497518665e63a33b"
     },
     {
-      "path": "数据/V1/C003.json",
+      "path": "数据/译文/zh/V1/C003.json",
       "bytes": 18229,
       "sha256": "8633ed3d3bcfbfcc65512a86b7a94697a74155c5ef104a8331548d3a5893662d"
     },
     {
-      "path": "数据/V1/C004.json",
+      "path": "数据/译文/zh/V1/C004.json",
       "bytes": 29764,
       "sha256": "c9784982a63f3c5954c1b20d8387b2c2e671c289516ca3d5d3b42123dc256a59"
     },
     {
-      "path": "数据/V1/C005.json",
+      "path": "数据/译文/zh/V1/C005.json",
       "bytes": 18364,
       "sha256": "8a74bc3b9a3f3abc05df98428118637280e8074f31676ffbda0094f57c352eda"
     },
     {
-      "path": "数据/V1/C006.json",
+      "path": "数据/译文/zh/V1/C006.json",
       "bytes": 30522,
       "sha256": "c40f0df4c0ec0bcd6401045b9b9cfbf2bb2172dbbab59dc2756b769aedb801ab"
     },
     {
-      "path": "数据/V1/C007.json",
+      "path": "数据/译文/zh/V1/C007.json",
       "bytes": 21628,
       "sha256": "ce835b867661ab6721cbe826981f4a62377d6539e5c56017e9ce5e2e4157373c"
     },
     {
-      "path": "数据/V1/C008.json",
+      "path": "数据/译文/zh/V1/C008.json",
       "bytes": 34497,
       "sha256": "4333b71fda2594d71806d801729a03ae3ad17a1878b27ce29213ca14e3da9e8a"
     },
     {
-      "path": "数据/V1/C009.json",
+      "path": "数据/译文/zh/V1/C009.json",
       "bytes": 43552,
       "sha256": "512899a44805a5b041ec810cb33e4d828f60d5cf1e15ccd10f244077a0ca892a"
     },
     {
-      "path": "数据/V1/C010.json",
+      "path": "数据/译文/zh/V1/C010.json",
       "bytes": 52494,
       "sha256": "fa28608b5e0a76551012510019620ad9d4ea3318a32fd9ed9becd59002a7e4ac"
     },
     {
-      "path": "数据/V1/C011.json",
+      "path": "数据/译文/zh/V1/C011.json",
       "bytes": 27060,
       "sha256": "8f42064cb0aa452951aa949e2649b6296ed2bb199c10bbfe47d9b2344e433e3c"
     },
     {
-      "path": "数据/V1/C012.json",
+      "path": "数据/译文/zh/V1/C012.json",
       "bytes": 32349,
       "sha256": "7be506e5b0850e1dc51d2c70990e72bd7ac31ba3b44cbce7160f2c15dbcc3b76"
     },
     {
-      "path": "数据/V1/C013.json",
+      "path": "数据/译文/zh/V1/C013.json",
       "bytes": 40057,
       "sha256": "503209877ac12a5612fcb90fa557fa09c8adbe81f8ddc748f45e30177b2088e6"
     },

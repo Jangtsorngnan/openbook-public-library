@@ -10,32 +10,32 @@
   "bytes": 250408,
   "files": [
     {
-      "path": "数据/JA/C001.json",
+      "path": "数据/译文/ja/JA/C001.json",
       "bytes": 23796,
       "sha256": "0d092ea17fe28ad3781586112150177f0e972815cd353daa0bf7a3d73ba3ecd0"
     },
     {
-      "path": "数据/JA/C002.json",
+      "path": "数据/译文/ja/JA/C002.json",
       "bytes": 38316,
       "sha256": "07321977f29c29639593c91ac205172a89d97261278403b8bf530404f4962f95"
     },
     {
-      "path": "数据/JA/C003.json",
+      "path": "数据/译文/ja/JA/C003.json",
       "bytes": 32852,
       "sha256": "406414122bf08e666120015c66aae871286ee95fabe469f738ed09cffc48782b"
     },
     {
-      "path": "数据/V1/C001.json",
+      "path": "数据/译文/zh/V1/C001.json",
       "bytes": 16436,
       "sha256": "733b90eef9314c89bc80282b5766dc25fb1244da1c79d5cf4fa1113298542255"
     },
     {
-      "path": "数据/V1/C002.json",
+      "path": "数据/译文/zh/V1/C002.json",
       "bytes": 28464,
       "sha256": "f2016f0fb221060b347cd482971c0cd63ac543a155e6756d40835338b97887bc"
     },
     {
-      "path": "数据/V1/C003.json",
+      "path": "数据/译文/zh/V1/C003.json",
       "bytes": 25333,
       "sha256": "5418e5e4fb46a588fe9c001f17d11a593f2d31d3df1479e0340372ccf9d8cfb7"
     },

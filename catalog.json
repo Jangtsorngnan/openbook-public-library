@@ -37,7 +37,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "克苏鲁的呼唤/manifest.json",
-        "sha256": "b546699418b179d0f2c584714e54bd40af957a36b29614e7294af154dae5e8e2"
+        "sha256": "5fbd7d20cdfe4783dae5b5ea7f8c89ddaf6803c4d33fef0f98b8c3f200406a0b"
       },
       "edition_languages": {
         "V1": "zh",
@@ -85,7 +85,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "星之彩/manifest.json",
-        "sha256": "21af43aae8145dd6d70999e28d4a2010a15ff4fcded667a8f742475543810648"
+        "sha256": "03874a4ca53ea61910a68d48783f31ec1cb33644345afecfe2ed7cf5cf78855e"
       },
       "edition_languages": {
         "V1": "zh"
@@ -134,7 +134,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "德意志意识形态（费尔巴哈篇·1926刊本）/manifest.json",
-        "sha256": "453493f4001a9789a0b36efbc4d0514fbdc6498814585412a8fe5b918fe972dc"
+        "sha256": "f206a1f08f3dd4f44beeda8fc479768a05251e4aebb95845f30cd64bd6754da3"
       },
       "edition_languages": {
         "V1": "zh",
@@ -180,7 +180,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "朝花夕拾/manifest.json",
-        "sha256": "d4a534b2b264c4282da1ca25bbaa08a5fbd04843bdec5b15dc53dbc9085ea665"
+        "sha256": "a736bb1d83cddbb82f5102cf8a0df5e99e7dcbe6b8064ba933535352ba65e802"
       },
       "source_language": "zh",
       "target_language": "en",
@@ -228,7 +228,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "小逻辑/manifest.json",
-        "sha256": "1a0a0d052f33b3a61b3511bbb730d6eef75cacc60419ee19c252ec38816130da"
+        "sha256": "f634502162d8cea81ed51218cf3f234793143984e43fb3fdbc49a5f59a683e9c"
       },
       "source_language": "de",
       "target_language": "zh",
@@ -277,7 +277,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "温顺的女人/manifest.json",
-        "sha256": "bcfad5042a6e5eb25fc85a566f9a797a3e2206dc9286bf58de51b54f5aea860c"
+        "sha256": "20dc25a995144bfcb8de728794d000b94d78e16a9e56e2268d42c9459630370d"
       },
       "source_language": "ru",
       "target_language": "zh",
@@ -324,7 +324,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "赌徒/manifest.json",
-        "sha256": "3bf1746de7225c14571a8da78c632e93db9704a49d89ccc0ba56d7ef83f7a23c"
+        "sha256": "7c9fd465ee314229cef883b1d236a35342af2ac73901cae7fa3bd42586a286dd"
       },
       "source_language": "ru",
       "target_language": "zh",
@@ -374,7 +374,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "永远的丈夫/manifest.json",
-        "sha256": "7e51fa2e880397543327e2c80c230094bc11e229a51a54a10b149be5f5a4f24c"
+        "sha256": "1c766231766f8854ef214dfa27a53f1bd4b0a40e15d5a0c20a8f5946aafa45b9"
       },
       "source_language": "ru",
       "target_language": "zh",
@@ -424,7 +424,7 @@
       "locator": {
         "kind": "repo-relative",
         "manifest": "双重人格/manifest.json",
-        "sha256": "d2cd5a7dee7cab073e011b619411e588cb388d5d0033aaec74821019ab998d2a"
+        "sha256": "922968593132480d4261578fbef50a62ee9e1fd336bae9dd21711524b162a8b1"
       },
       "source_language": "ru",
       "target_language": "zh",
